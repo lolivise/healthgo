@@ -1,28 +1,45 @@
 ---
 name: data-sources
-description: What data exists for Darren — Garmin + daily weigh-ins + his fixed diet + Telegram (eating out, notes, /feel, voice, meal/blood photos). NO InBody since 2026-10-10 (gym removed the machine); one historical scan only
+description: What data exists for Darren — Garmin + daily weigh-ins + his fixed diet + Telegram (eating out, notes, /feel, voice, meal/blood/InBody photos). InBody is BACK at his gym (2026-11-30, after a gap from 2026-10-10); record scans when he sends them, never nag for one
 metadata:
   type: project
 ---
 
-**No more InBody (Darren, 2026-10-10):** his gym cancelled the InBody machine, so there will be no further scans. The bot's
-`/inbody` command was removed. **Never ask him for an InBody and never plan around one.**
+**InBody is back (Darren, 2026-11-30):** "recently, our gym bring the inbody back." The gym had removed the machine on
+2026-10-10; from then until 2026-11-29 there were no scans. The bot's `/inbody` command (photo of the printout) and
+`healthgo add inbody` (with its `--check` consistency validator) were restored on 2026-11-30.
 
-What exists from now on:
+What exists:
 - **Garmin:** daily weigh-ins (scale), sleep, HRV, RHR, stress, Body Battery, steps, activities and strength sets.
 - **Diet:** the fixed daily diet ([[daily-diet-baseline]]), so intake is known.
-- **Telegram bot:** `/eat` (eating out, text or meal photo), `/note`, `/feel` (when something is wrong), voice notes, `/weight`, `/blood`.
+- **Telegram bot:** `/eat` (eating out, text or meal photo), `/inbody` (scan photo), `/note`, `/feel` (when something is
+  wrong), voice notes, `/weight`, `/blood`.
+- **InBody scans**, whenever he does one (no fixed cadence known yet), in `data/manual/inbody.jsonl`.
 - **Bloodwork** twice a year.
 
-**History:** one scan, 2026-09-27: 91.4 kg, 25.5 % BF → lean mass ≈ 68 kg (BIA error ±~3 points, [[evidence-asian-hepb]]).
-It stays in `data/manual/inbody.jsonl` as the only body-composition anchor.
+**Scans so far** (both reported as weight + BF% only, no printout):
+
+| Date | Weight | BF % | Fat mass (calc) | Lean (calc) |
+|---|---|---|---|---|
+| 2026-09-27 | 91.4 kg | 25.5 | 23.3 kg | 68.1 kg |
+| 2026-11-29 | 90.6 kg | 24.5 | 22.2 kg | 68.4 kg |
+
+The 11-29 InBody weight is ~1.7 kg above his Garmin morning scale (88.9 kg on 11-27), so it was not taken under morning
+fasted conditions. The −1.0 point BF change is inside the BIA noise band ([[evidence-asian-hepb]]: < ~1–1.5 points is
+noise; act on a 3+ scan trend under the same conditions). Lean ≈ 68 kg held across both, which supports the 68 kg
+assumption in `config/plan.json` → `body.lean_mass_kg_est`.
 
 **How to apply:**
-- **Muscle signal = strength:** e1RM or reps at the same load against his W41-onward numbers; no load drop is
+- **Don't ask for a scan.** No weekly InBody ask in reviews (CLAUDE.md: no tracking chores). When one arrives, record it
+  (`/log` rules) and use the latest scan in the next review next to the weight-based estimate.
+- **Muscle signal = strength first:** e1RM or reps at the same load against his W41-onward numbers; no load drop is
   deliberate any more, so a decrease is real ([[training-routine]]), plus a loss rate within target and protein ≥1.6 g/kg.
-- **Body fat is estimated, not measured:** BF ≈ (weight − 68) ÷ weight, assuming lean mass held. 15–18 % ≈ 80–83 kg. Say it is
-  a rough estimate; strength holding is what makes the 68 kg assumption believable.
-- If he ever gets a DEXA or another BIA, record it as a one-off; don't recreate a weekly ask.
+  InBody SMM is a second signal only when a scan reports it, and only a change ≥ ~1 kg or a 3-scan trend counts.
+- **Body fat between scans is estimated:** BF ≈ (weight − 68) ÷ weight, assuming lean mass held. 15–18 % ≈ 80–83 kg. Say it
+  is a rough estimate. Re-derive lean mass from each new scan; change `lean_mass_kg_est` only when a 3-scan trend moves
+  it beyond the noise band.
+- **Same conditions** make scans comparable: morning, fasted, after the toilet, no hard training in the prior 12 h. Mention
+  this once if a scan's weight is far from his Garmin morning weight; don't turn it into a chore.
 
 **Body-fat scale / DEXA: researched and declined (2026-10-23).** After the comparison in
 `research/measurement/Home body fat scales comparison.md` (pick would have been Garmin Index S2; DEXA in Perth ≈ A$120–185),

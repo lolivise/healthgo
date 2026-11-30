@@ -96,7 +96,7 @@
   },
   "body": {
     "lean_mass_kg_est": 68.1,
-    "note": "from the only InBody scan, 2026-09-27 (91.4 kg, 25.5 %); no scans since the gym removed the machine (data-sources.md)"
+    "note": "InBody 2026-09-27 (91.4 kg, 25.5 %) -> 68.1; 2026-11-29 (90.6 kg, 24.5 %) -> 68.4, within noise, so kept; change only on a 3-scan trend (data-sources.md)"
   },
   "strength": {
     "_comment": "Baseline and exclusions for prepare-week's strength_since_baseline (training-routine.md). Every load from W41 on is real.",

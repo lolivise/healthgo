@@ -23,7 +23,7 @@ controller (Opus) makes every judgment, so **report numbers, not opinions.** Nev
    cut-offs the brief gives**: weights, sets, activities, meals, sleep, HRV and RHR run through `through` (today
    included, since he weighs in and trains in the morning); steps, stress and Body Battery low run through
    `all_day_metrics_through` (yesterday before 18:00, today from 18:00). `prepare-week` already does this. Tables:
-   `daily`, `weights`, `activities`, `sets` (with `e1rm_kg`), `inbody` (history only), `eating_out`, `bloodwork`,
+   `daily`, `weights`, `activities`, `sets` (with `e1rm_kg`), `inbody`, `eating_out`, `bloodwork`,
    `reviews`, `notes`; view `strength_top`. Useful queries are in `.claude/skills/review/reference.md`.
 
 ## Return format (plain text, ≤ 60 lines, no raw JSON dumps)
@@ -33,6 +33,7 @@ DATA STATUS: complete_through=…, sync=<ok|failed: reason>, previous_pull_at=�
 LAST 5 WEEKS (from last_5_weeks): one line per week: avg kg (change), weigh-ins, sleep h, RHR, HRV, stress, steps, eat-out kcal
 WEIGHT: avg wk …, prev wk …, change … kg (…%), trend14 …%/wk, trend28 …%/wk, weigh-ins …, lost since cut …
 MAINTENANCE EST: … kcal
+INBODY: latest <date> weight/BF%/SMM/fat mass/visceral (whatever was recorded); previous <date> …; omit the line if there is no scan
 EATING OUT recorded this week: …
 LAST REVIEW: <date> (<n> days)
 RECOVERY (week vs 4w baseline): RHR … vs …; HRV … vs … (statuses: …); sleep h … vs …; score …; stress … vs …; BB high … vs …; steps …

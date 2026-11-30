@@ -35,7 +35,7 @@ Darren's standing rule (2026-10-09), for token efficiency:
 |---|---|---|
 | **Pulling Garmin data**: routine sync, re-pull a range, status, build-db | **Haiku** | `health-ops` spawned with `model: "haiku"` (Darren, 2026-10-10) |
 | Execution: recording entries, commits, troubleshooting (login failures, 429s, launchd, library bump) | **Sonnet** | `health-ops` agent |
-| **Reading blood-report images**: extracting the values | **Sonnet** | `health-ops` agent, given the file path. Opus never opens images |
+| **Reading InBody / blood-report images**: extracting the values | **Sonnet** | `health-ops` agent, given the file path. Opus never opens images |
 | **Reading meal photos** (eating-out kcal estimate) | **Haiku** | `health-ops` spawned with `model: "haiku"` |
 | Voice notes | Workers AI Whisper | transcribed in the Worker; the text is handled like any note |
 | Information gathering: Garmin sync, running prep, querying the DB, building the numeric digest | **Haiku** | `health-data` agent (pinned `model: haiku`) |
@@ -67,13 +67,13 @@ each git command as its own Bash call from the repo root (no `cd … &&` chains)
 `tag` or `stash drop` without an explicit ask. Everything is committed except the derived
 `data/healthgo.db`.
 
-## No InBody anymore
+## InBody: back since 2026-11-30
 
-His gym removed its InBody machine (2026-10-10), so no new scans will ever exist. The one scan (2026-09-27: 91.4 kg,
-25.5 %) stays in `data/manual/inbody.jsonl` and the `inbody` table as history only. Body-fat % is no longer measured:
-progress toward the 15-18 % goal is estimated from the weight trend, assuming lean mass of about 68 kg
-(15-18 % is roughly 80-83 kg), a rough estimate. Data sources now: Garmin (incl. strength sets, sleep, HRV), weight,
-eating out, and `/feel` + notes via Telegram.
+His gym removed its InBody machine on 2026-10-10 and brought it back in late November. The bot's `/inbody` command (photo
+of the printout) and `healthgo add inbody` (with `--check`) were restored on 2026-11-30. Scans: 2026-09-27 (91.4 kg,
+25.5 %) and 2026-11-29 (90.6 kg, 24.5 %), both weight + BF% only. **Record a scan when he sends one; never ask for one.**
+Between scans, progress toward the 15-18 % goal is estimated from the weight trend, assuming lean mass of about 68 kg
+(15-18 % is roughly 80-83 kg), a rough estimate. Details: `.claude/memory/data-sources.md`.
 
 ## Layout
 
@@ -82,7 +82,7 @@ eating out, and `/feel` + notes via Telegram.
 | `src/healthgo/` | Python CLI (`uv run healthgo …`): `pull`, `sync`, `daily` (old job), `check`, `review-plan`, `prepare-week`, `add`, `status`, `build-db`, `inbox`, `login`, `notify-test`, `send-report`, `install-launchd`, `pubmed`, `ask`, `transcript`, `whatif` |
 | `data/garmin/daily/YYYY/DATE.json` | Raw Garmin responses for one day: summary, sleep, HRV, stress, Body Battery, RHR, weigh-ins, … |
 | `data/garmin/activities/YYYY-MM/DATE_ID/` | `summary.json`, `sets.json` (strength), `activity.fit` |
-| `data/manual/*.jsonl` | Things Garmin never sees (`inbody` is history only, see below): `eating_out`, `bloodwork`, `weight` (seed), `reviews`, `notes` |
+| `data/manual/*.jsonl` | Things Garmin never sees: `inbody`, `eating_out`, `bloodwork`, `weight` (seed), `reviews`, `notes` |
 | `research/claims/` | `/ask` myth-buster records (繁中), one per source, = the Telegram answer; `README.md` index, `sources.md` track record per channel/site |
 | `research/plan-questions/` | `/ask` answers about his own plan (what-if swaps, projections), 繁中, = the Telegram answer; `README.md` index |
 | `data/asks/pulls/` | `/ask` working files (transcripts, PubMed pulls), git-ignored |
@@ -98,7 +98,7 @@ eating out, and `/feel` + notes via Telegram.
 | `.claude/agents/` | Workers (`health-data` on Haiku, `ask-judge`/`plan-judge` on Opus, the rest Sonnet): `health-data`, `health-ops`, `health-writer`, `health-research`, `ask-intake`, `ask-check`, `ask-judge`, `plan-intake`, `plan-judge` (see Model split) |
 | `friends/tom/` | Training notes for Darren's friend Tom (T2 diabetes on GLP-1, hunched posture, beginner): profile and safety, 2-day plan, session log. Not part of the pipeline; Darren's own memory and safety limits don't apply to him |
 
-**Database tables:** `daily`, `weights`, `activities`, `sets` (with `e1rm_kg`), `inbody` (history: one scan, 2026-09-27), `eating_out`,
+**Database tables:** `daily`, `weights`, `activities`, `sets` (with `e1rm_kg`), `inbody`, `eating_out`,
 `bloodwork`, `reviews`, `notes`; view `strength_top`.
 
 ## Automation
@@ -121,7 +121,7 @@ capped at one credential attempt per 24h.
 
 - `/review`: the review, any day. Sunday from 18:00 a full week; otherwise mid-week through today; a missed Sunday
   is caught up first. Pull fresh data, ask about eating out, verdict, 繁中 report, commit, send to Telegram.
-- `/log`: record eating out (text or meal photo), bloodwork, a manual weight, or a note.
+- `/log`: record an InBody scan (photo or numbers), eating out (text or meal photo), bloodwork, a manual weight, or a note.
 - `/sync`: manual sync or backfill, status, and troubleshooting Garmin login, 429s, launchd and the library pin.
 - `/ask`: the long-running answer desk, two desks behind one command. **Plan desk**: a question about his own plan (food or
   exercise swap, more cardio, "if my weight/lifts are Z…") → `healthgo whatif` projections + evidence, answered in 繁中,

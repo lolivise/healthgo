@@ -19,14 +19,15 @@ model" — and then: "write this as a rule or a skill".
   verdict and changes, and updates memory.
 
 **Images go to Sonnet too (Darren, 2026-10-09):** "when doing any images parsing, use sonnet agent. do not use
-opus. it will be overkilled". `health-ops` reads bloodwork and meal photos by file path and returns the values.
+opus. it will be overkilled". `health-ops` reads InBody, bloodwork and meal photos by file path and returns the values.
 Opus checks the returned numbers and makes the judgment calls. Photos come in through the Telegram
 inbox (`data/inbox/`). If one is pasted into chat, ask him to resend it via the bot.
 
 **Revised 2026-10-09, after Darren asked whether Haiku would be accurate:**
 - **Meal photos → `health-ops` on Haiku** (`model: "haiku"`). The kcal is an estimate anyway.
-- **Bloodwork photos stay on Sonnet.** One misread digit could matter, and they are rare.
-- InBody no longer exists (2026-10-10), so its `--check` validator and the Haiku-vs-Sonnet comparison were dropped ([[data-sources]]).
+- **InBody and bloodwork photos stay on Sonnet.** One misread digit (e.g. SMM) could matter, and they are rare.
+- **InBody numbers go through `healthgo add inbody --check`** (internal consistency) before recording. InBody was gone
+  2026-10-10 → 2026-11-30 ([[data-sources]]); the old one-time Haiku-vs-Sonnet comparison was not revived.
 - **Voice notes:** no Claude model takes audio. Workers AI Whisper transcribes them in the Worker, and the transcript is
   text like any note.
 

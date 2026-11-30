@@ -79,11 +79,11 @@ Login trouble belongs to `/sync`.
 
 ## 3. Read the Telegram inbox, then ask Darren: Opus. These are the only questions allowed
 
-**Inbox first.** Darren logs from his phone through the Telegram bot (`/eat`, `/feel`, `/weight`, `/note`,
+**Inbox first.** Darren logs from his phone through the Telegram bot (`/eat`, `/feel`, `/inbody`, `/weight`, `/note`,
 `/blood`, photos). `pull` already fetched new entries, so wait for the step 2 agent, then run
 `uv run healthgo inbox --list` (a short table). For each pending entry, read `data/inbox/<stem>.json` (text only). Extract text values
 as in `/log` step 1. **Never open the photos in the main thread**: pass their paths to `health-ops`, which reads them
-with Sonnet (meal photos: spawn it with `model: "haiku"`; bloodwork photos on Sonnet), records them, and returns the extracted values. The brief also tells it to run
+with Sonnet (meal photos: spawn it with `model: "haiku"`; InBody and bloodwork photos on Sonnet; InBody follows `/log`'s `--check` rule), records them, and returns the extracted values. The brief also tells it to run
 `uv run healthgo inbox --done <id> …` for every entry it recorded. An entry dated before the review window still
 counts if it was never recorded. Don't ask about anything the inbox already answers.
 
@@ -100,7 +100,7 @@ read without him (e.g. no workouts for 6 days), one short question is fine.
 
 Work through `reference.md` → **Decision rules**:
 - **Rate:** 14- and 28-day weight trend against the 0.5–0.75%/wk target and the 1% cap.
-- **Muscle:** e1RM of the main lifts against the prior 4 weeks, plus rate of loss staying within target and protein adequacy (no InBody anymore; see `reference.md`).
+- **Muscle:** e1RM of the main lifts against the prior 4 weeks, plus rate of loss staying within target and protein adequacy; the latest InBody scan if there is a new one since the last review (see `reference.md`). Never ask for a scan.
 - **Recovery:** RHR, HRV, sleep, stress and Body Battery against his own baseline.
 - **Context:** cut week, phase (gentle cut → maintenance from 2026-12-14, see `cutting-goal-2026.md`), days to the trip; ground advice in the `evidence-*.md` memories (open the one you need).
 - **Health guard:** run `reference.md` → **Health-guard checklist**. The digest's HEALTH GUARD line already bands

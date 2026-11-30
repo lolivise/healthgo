@@ -8,8 +8,8 @@ metadata:
 Darren, 2026-10-20: "My main goal is to keep my body in good shape. During my diet, I should look forward to my
 physical performance or how well I perform in sports."
 
-**Why:** he wants to look and feel fit, not just weigh less ([[user-profile]], [[cutting-goal-2026]]). With no InBody
-any more ([[data-sources]]), performance is also the only real check that the weight lost is fat, not muscle.
+**Why:** he wants to look and feel fit, not just weigh less ([[user-profile]], [[cutting-goal-2026]]). With InBody only
+occasional and noisy ([[data-sources]]), performance is also the main check that the weight lost is fat, not muscle.
 
 **How to apply:**
 - In every review, judge the cut **performance first**, scale second. Put a short performance line in the verdict

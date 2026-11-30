@@ -124,6 +124,6 @@ add shoulder-width work (side delts, shrugs) only as small tweaks inside a revie
 zero" 2-session/wk floor were proposed and **declined for now** (2026-10-12: "no, not now"). Don't re-push them; raise
 again only if the data shows fatigue building or he starts skipping weeks.
 
-**How to apply:** there is no InBody any more ([[data-sources]]), so the muscle signal is strength from
+**How to apply:** InBody scans are occasional ([[data-sources]]), so the main muscle signal is strength from
 `strength_since_baseline`; any decrease is real and counts. Training advice stays as targeted tweaks to this split
 ([[review-preferences]]); watch shoulder loads ([[health-conditions]]). Update "Current load decisions" at each review.

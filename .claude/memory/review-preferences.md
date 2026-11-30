@@ -1,13 +1,14 @@
 ---
 name: review-preferences
-description: How reviews must run — no InBody (gone 2026-10-10), ask eating-out since last review, 繁中 report with verdict on top, training tweaks only, no waist/photos
+description: How reviews must run — never ask for InBody (use the latest scan if he sent one), ask eating-out since last review, 繁中 report with verdict on top, training tweaks only, no waist/photos
 metadata:
   type: feedback
 ---
 
 Decided with Darren 2026-10-09:
 
-- **InBody: no longer exists** (gym removed it, 2026-10-10). Never ask for it ([[data-sources]]).
+- **InBody: back since 2026-11-30, but never ask for it.** If he sent a scan since the last review, use it
+  ([[data-sources]]); otherwise don't mention it.
 - **Eating out:** about once every 1–2 weeks (team lunch, friends). **At every review ask "did you eat
   out since the last review? when, roughly what?" and record the answer**, including "none".
 - **Dropped on purpose:** waist measurements and progress photos ("too much, it will turn me off").

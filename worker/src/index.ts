@@ -14,6 +14,7 @@ export interface Env {
 
 const LABELS: Record<string, string> = {
   eat: "外食",
+  inbody: "InBody",
   weight: "體重",
   note: "備註",
   blood: "驗血",
@@ -24,6 +25,7 @@ const LABELS: Record<string, string> = {
 // Asked after a bare command tapped from the menu; the next message gets that kind.
 const PROMPTS: Record<string, string> = {
   eat: "🍽 吃了什麼？哪一天、哪一餐、大概內容（也可以傳照片）",
+  inbody: "📊 請傳 InBody 結果照片",
   weight: "⚖️ 體重多少？（例：90.8）",
   blood: "🩸 請傳驗血報告照片或文字",
   note: "📝 要記什麼？",
@@ -36,6 +38,7 @@ const HELP =
   "/eat 記外食：Cargill 菜單、廚房自己配、常吃，或自由輸入\n" +
   "　例：/eat 雞排飯、/eat 廚房 白飯1 紅燒肉1.5 蛋1、/eat 朋友聚餐，韓式烤肉\n" +
   "/feel 身體狀況回報（點選回答）\n" +
+  "/inbody 附上 InBody 結果照片\n" +
   "/weight 體重數字\n" +
   "/blood 驗血結果（文字或照片）\n" +
   "/note 其他備註（不加指令也會當備註）\n" +
@@ -47,7 +50,7 @@ const HELP =
   "🎙 也可以傳語音（會自動轉成文字）\n" +
   "也可以從選單點指令，再輸入內容或傳照片。";
 
-const COMMAND = /^\/(eat|feel|weight|note|blood|ask|help|start|cancel)(?:@\w+)?(?:\s+([\s\S]*))?$/i;
+const COMMAND = /^\/(eat|feel|inbody|weight|note|blood|ask|help|start|cancel)(?:@\w+)?(?:\s+([\s\S]*))?$/i;
 
 function safeEqual(a: string, b: string): boolean {
   const enc = new TextEncoder();
@@ -156,7 +159,7 @@ async function handleCallback(cq: any, env: Env): Promise<void> {
 // ---- Voice messages: Telegram getFile -> Workers AI Whisper -> text ----
 
 const WHISPER = "@cf/openai/whisper-large-v3-turbo";
-const WHISPER_PROMPT = "以下是繁體中文的健康紀錄，可能夾雜英文，例如 leg day。";
+const WHISPER_PROMPT = "以下是繁體中文的健康紀錄，可能夾雜英文，例如 leg day、InBody。";
 const MAX_VOICE_S = 5 * 60;
 const MAX_VOICE_BYTES = 20 * 1024 * 1024;
 

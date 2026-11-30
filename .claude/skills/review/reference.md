@@ -24,10 +24,12 @@ Judge on **trends, not single days**. Weight noise from salt, carbs, creatine an
   W41. From W41 (2026-10-05) on every load is real, so **any drop in e1RM or reps at the same load against W41-or-later
   numbers is real strength loss**. Never explain it away as "deliberately lighter" or "technique phase". Don't compare
   against pre-W41 loads (that drop was the phase, already done). See memory `training-routine.md`.
-- **Muscle signal (no InBody anymore, gym removed it 2026-10-10):** strength on those lifts, plus the rate of loss staying
-  within target (at most about 0.5-0.75 %/wk) and protein adequacy. Body-fat % is no longer measured: progress toward the
-  15-18 % goal is estimated from the weight trend, assuming lean mass of about 68 kg from the one 2026-09-27 scan
-  (91.4 kg, 25.5 %), so 15-18 % is roughly 80-83 kg. Treat it as a rough estimate.
+- **Muscle signal:** strength on those lifts first, plus the rate of loss staying within target (at most about
+  0.5-0.75 %/wk) and protein adequacy. InBody is back (2026-11-30) but scans are occasional and unprompted: use the
+  latest scan (`inbody_latest` / `inbody_previous` in the digest) as a second signal, and treat changes under ~1-1.5 points
+  BF or ~1 kg SMM as noise (memory `evidence-asian-hepb.md`). Between scans, body fat is estimated from the weight trend,
+  assuming lean mass of about 68 kg (scans: 2026-09-27 91.4 kg / 25.5 % → 68.1; 2026-11-29 90.6 kg / 24.5 % → 68.4), so
+  15-18 % is roughly 80-83 kg. Treat it as a rough estimate. Ignore `inbody_missing_this_week`: never ask for a scan.
 - **Creatine** (5 g/day) holds water. Keep it constant, and don't read a creatine change as fat.
 - **Shoulder:** any OHP or shoulder-press load jump, or pain he mentions → keep the load moderate, use 8–12 reps, and suggest a
   landmine press or neutral-grip dumbbell press as a swap.

@@ -27,8 +27,9 @@ earlier InBody history. (An earlier note dated this scan 2026-10-04; that was wr
 Darren 2026-10-09.)
 
 **End goal: 15–18% body fat.** Holding ~68 kg lean mass that is **≈ 80–83 kg**. Re-derive from each
-new InBody scan rather than trusting this number. **No more scans after 2026-10-10** ([[data-sources]]): this is the only anchor,
-so progress is estimated from weight with lean mass assumed ≈ 68 kg.
+new InBody scan rather than trusting this number. **Second scan 2026-11-29: 90.6 kg, 24.5 %** → lean ≈ 68.4 kg, so the
+≈ 68 kg anchor held (change within BIA noise). InBody is back but occasional ([[data-sources]]); between scans progress is
+estimated from weight with lean mass assumed ≈ 68 kg.
 
 **Weigh-in caveat:** the 92.9 kg on 2026-09-29 was a spike after a BBQ party on 09-28, not real
 regain. He was 91.4 kg on 09-26, 09-27 and 09-28 (logged retroactively as manual weights). Expect

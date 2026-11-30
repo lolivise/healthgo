@@ -4,7 +4,7 @@
 - [Chicken marinades](chicken-marinades.md) — Mustard 蜜芥 / Tikka 咖哩優格 / Char Siu 叉燒, 1 kg each, all 3 made together, rotated daily, leftover discarded (~30 % eaten) → avg +50 kcal, +280 mg Na/day (missed until 10-16); texture fix = thermometer + 0.3 % soda
 - [Health conditions](health-conditions.md) — Hep B (controlled) on **entecavir** 0.5 mg ~10:30 am, self-managed (empty stomach ±2 h, never stop, creatine skews eGFR); **finasteride 1.25 mg/day for hair, restarted 2026-11-19 after 6+ months off**; right shoulder flares on heavy OHP; bloodwork 2×/yr, all normal
 - [Safety limits](safety-limits.md) — never advise past: 0.7 %/wk (>84 kg) / 0.5 % (≤84 kg), 1 % hard stop; 1,700 kcal total and after exercise (EA); protein 1.6 g/kg & 2.3 g/kg FFM; fat 0.7 g/kg; sleep ≥7 h; red flags (tightened 10-25)
-- [Review preferences](review-preferences.md) — no InBody, ask eating-out each review; Sunday ≥18:00 = full week; else mid-week through today (steps/stress only from 18:00); missed Sunday caught up first; 繁中 verdict-first; no waist/photos; every report sent to Telegram
+- [Review preferences](review-preferences.md) — never ask for InBody (use it if sent), ask eating-out each review; Sunday ≥18:00 = full week; else mid-week through today (steps/stress only from 18:00); missed Sunday caught up first; 繁中 verdict-first; no waist/photos; every report sent to Telegram
 - [Trip Taiwan 2027](trip-taiwan-2027.md) — 2027-01-23→02-25 family road trip, will overeat; plan before/during/after; alerts off
 - [Garmin data access](garmin-data-access.md) — garminconnect 0.3.17, 1Password HealthGo/secrets, ≤1 login/24h, no readiness/VO2 on his watch, grams
 - [Git policy](git-policy.md) — commit & push straight to main without asking; never force-push
@@ -14,7 +14,7 @@
 - [Supplements](supplements.md) — whey, creatine, fish oil, CoQ10, Blackmores Mg citrate (B6-free, swapped 2026-10-09), multivitamin w/ ginseng; tell doctor re Hep B
 - [Feel check-in](feel-checkin.md) — Telegram /feel symptom questions (no libido); re-review the question set at the first review ≥ 2026-11-09
 - [Cargill Cafe](cargill-cafe.md) — he co-owns it, usual eat-out; POS recipes → real kcal (planned); menu dishes + self-assembled kitchen bowls
-- [Data sources](data-sources.md) — Garmin + weight + fixed diet + Telegram only; NO InBody since 2026-10-10 (gym removed it); BF estimated from weight, lean ≈ 68 kg; BF scale/DEXA researched & declined 2026-10-23
+- [Data sources](data-sources.md) — Garmin + weight + fixed diet + Telegram only; InBody BACK 2026-11-30 (gap 10-10→11-29), record when sent, never ask; scans 09-27 25.5 %, 11-29 24.5 %; lean ≈ 68 kg; BF scale/DEXA researched & declined 2026-10-23
 - [Performance first](performance-first.md) — main goal = body in good shape; judge the cut by strength/cardio/recovery before the scale; performance drop alone → slow the cut
 - [Christmas party 2026](event-christmas-party-2026.md) — Fri 12-04 dress-up; projection 10-25: ~87 kg at plan pace, ~85.2 kg at the 0.7 %/wk cap (ceiling, not a target)
 - [Evidence-only answers](evidence-only-answers.md) — STANDING RULE 10-27: every answer cites verified research (paper, design, n, how measured); never common sense/model memory; no evidence → say so
