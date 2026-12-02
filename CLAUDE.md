@@ -71,7 +71,9 @@ each git command as its own Bash call from the repo root (no `cd … &&` chains)
 
 His gym removed its InBody machine on 2026-10-10 and brought it back in late November. The bot's `/inbody` command (photo
 of the printout) and `healthgo add inbody` (with `--check`) were restored on 2026-11-30. Scans: 2026-09-27 (91.4 kg,
-25.5 %) and 2026-11-29 (90.6 kg, 24.5 %), both weight + BF% only. **Record a scan when he sends one; never ask for one.**
+25.5 %, text only) and 2026-11-29 (90.3 kg, 24.5 %, full readout with segmentals). **The gym's machine is a Tanita
+MC-780MA, not an InBody**: its "muscle mass" is not InBody SMM, so compare it only with Tanita scans.
+**Record a scan when he sends one; never ask for one.**
 Between scans, progress toward the 15-18 % goal is estimated from the weight trend, assuming lean mass of about 68 kg
 (15-18 % is roughly 80-83 kg), a rough estimate. Details: `.claude/memory/data-sources.md`.
 

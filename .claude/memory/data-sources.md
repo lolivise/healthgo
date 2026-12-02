@@ -17,24 +17,31 @@ What exists:
 - **InBody scans**, whenever he does one (no fixed cadence known yet), in `data/manual/inbody.jsonl`.
 - **Bloodwork** twice a year.
 
-**Scans so far** (both reported as weight + BF% only, no printout):
+**The gym machine is a Tanita MC-780MA, not an InBody** (found 2026-12-02 from his display photos). He calls it
+"InBody"; the data still goes in `inbody.jsonl` / `/inbody`, with `"device"` set. Tanita reports **muscle mass**
+(skeletal + smooth muscle + water), which is **not** InBody skeletal muscle mass (SMM), so it is stored under
+`other.muscle_mass_kg` with `skeletal_muscle_kg` left null. Compare Tanita only with Tanita. The 09-27 device is unknown.
 
-| Date | Weight | BF % | Fat mass (calc) | Lean (calc) |
-|---|---|---|---|---|
-| 2026-09-27 | 91.4 kg | 25.5 | 23.3 kg | 68.1 kg |
-| 2026-11-29 | 90.6 kg | 24.5 | 22.2 kg | 68.4 kg |
+**Scans so far:**
 
-The 11-29 InBody weight is ~1.7 kg above his Garmin morning scale (88.9 kg on 11-27), so it was not taken under morning
-fasted conditions. The −1.0 point BF change is inside the BIA noise band ([[evidence-asian-hepb]]: < ~1–1.5 points is
-noise; act on a 3+ scan trend under the same conditions). Lean ≈ 68 kg held across both, which supports the 68 kg
-assumption in `config/plan.json` → `body.lean_mass_kg_est`.
+| Date | Device | Weight | BF % | Fat mass | Lean | Muscle mass (Tanita) |
+|---|---|---|---|---|---|---|
+| 2026-09-27 | unknown (text only) | 91.4 kg | 25.5 | 23.3 kg (calc) | 68.1 kg (calc) | — |
+| 2026-11-29 | Tanita MC-780MA (photo) | 90.3 kg | 24.5 | 22.1 kg | 68.2 kg | 64.8 kg; trunk 34.0, arms 3.8/3.8, legs 11.5/11.6 |
+
+11-29 segmental fat %: trunk 28.9, arm L 23.2 / R 27.4 (R read blurry), legs 17.8 / 18.0. His text said 90.6 kg; the
+photo reads 90.3, and the photo is what is recorded. The scan weight is ~1.4 kg above his Garmin morning scale (88.9 kg
+on 11-27), so it was not taken under morning fasted conditions. The −1.0 point BF change is inside the BIA noise band
+([[evidence-asian-hepb]]: < ~1–1.5 points is noise; act on a 3+ scan trend under the same conditions), and it may also
+be a device change. Lean ≈ 68 kg held across both, which supports the 68 kg assumption in `config/plan.json` →
+`body.lean_mass_kg_est`.
 
 **How to apply:**
 - **Don't ask for a scan.** No weekly InBody ask in reviews (CLAUDE.md: no tracking chores). When one arrives, record it
   (`/log` rules) and use the latest scan in the next review next to the weight-based estimate.
 - **Muscle signal = strength first:** e1RM or reps at the same load against his W41-onward numbers; no load drop is
   deliberate any more, so a decrease is real ([[training-routine]]), plus a loss rate within target and protein ≥1.6 g/kg.
-  InBody SMM is a second signal only when a scan reports it, and only a change ≥ ~1 kg or a 3-scan trend counts.
+  Scan muscle (Tanita muscle mass, same device only) is a second signal, and only a change ≥ ~1 kg or a 3-scan trend counts.
 - **Body fat between scans is estimated:** BF ≈ (weight − 68) ÷ weight, assuming lean mass held. 15–18 % ≈ 80–83 kg. Say it
   is a rough estimate. Re-derive lean mass from each new scan; change `lean_mass_kg_est` only when a 3-scan trend moves
   it beyond the noise band.
