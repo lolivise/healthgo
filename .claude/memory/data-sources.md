@@ -20,20 +20,20 @@ What exists:
 **The gym machine is a Tanita MC-780MA, not an InBody** (found 2026-12-02 from his display photos). He calls it
 "InBody"; the data still goes in `inbody.jsonl` / `/inbody`, with `"device"` set. Tanita reports **muscle mass**
 (skeletal + smooth muscle + water), which is **not** InBody skeletal muscle mass (SMM), so it is stored under
-`other.muscle_mass_kg` with `skeletal_muscle_kg` left null. Compare Tanita only with Tanita. The 09-27 device is unknown.
+`other.muscle_mass_kg` with `skeletal_muscle_kg` left null. Compare Tanita only with Tanita. **Every scan so far is on this
+same machine** (Darren confirmed 2026-12-02), so the scans compare directly.
 
 **Scans so far:**
 
 | Date | Device | Weight | BF % | Fat mass | Lean | Muscle mass (Tanita) |
 |---|---|---|---|---|---|---|
-| 2026-09-27 | unknown (text only) | 91.4 kg | 25.5 | 23.3 kg (calc) | 68.1 kg (calc) | — |
+| 2026-09-27 | Tanita MC-780MA (text only) | 91.4 kg | 25.5 | 23.3 kg (calc) | 68.1 kg (calc) | — |
 | 2026-11-29 | Tanita MC-780MA (photo) | 90.3 kg | 24.5 | 22.1 kg | 68.2 kg | 64.8 kg; trunk 34.0, arms 3.8/3.8, legs 11.5/11.6 |
 
 11-29 segmental fat %: trunk 28.9, arm L 23.2 / R 27.4 (R read blurry), legs 17.8 / 18.0. His text said 90.6 kg; the
 photo reads 90.3, and the photo is what is recorded. The scan weight is ~1.4 kg above his Garmin morning scale (88.9 kg
 on 11-27), so it was not taken under morning fasted conditions. The −1.0 point BF change is inside the BIA noise band
-([[evidence-asian-hepb]]: < ~1–1.5 points is noise; act on a 3+ scan trend under the same conditions), and it may also
-be a device change. Lean ≈ 68 kg held across both, which supports the 68 kg assumption in `config/plan.json` →
+([[evidence-asian-hepb]]: < ~1–1.5 points is noise; act on a 3+ scan trend under the same conditions). Same device, so it isn't a device effect. Lean ≈ 68 kg held across both, which supports the 68 kg assumption in `config/plan.json` →
 `body.lean_mass_kg_est`.
 
 **How to apply:**

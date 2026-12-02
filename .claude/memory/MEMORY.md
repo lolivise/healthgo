@@ -14,7 +14,7 @@
 - [Supplements](supplements.md) — whey, creatine, fish oil, CoQ10, Blackmores Mg citrate (B6-free, swapped 2026-10-09), multivitamin w/ ginseng; tell doctor re Hep B
 - [Feel check-in](feel-checkin.md) — Telegram /feel symptom questions (no libido); re-review the question set at the first review ≥ 2026-11-09
 - [Cargill Cafe](cargill-cafe.md) — he co-owns it, usual eat-out; POS recipes → real kcal (planned); menu dishes + self-assembled kitchen bowls
-- [Data sources](data-sources.md) — Garmin + weight + fixed diet + Telegram only; InBody BACK 2026-11-30 (gap 10-10→11-29), record when sent, never ask; gym machine = Tanita MC-780MA (muscle mass ≠ SMM, same-device only); scans 09-27 25.5 %, 11-29 90.3 kg 24.5 % (full segmental); lean ≈ 68 kg; BF scale/DEXA researched & declined 2026-10-23
+- [Data sources](data-sources.md) — Garmin + weight + fixed diet + Telegram only; InBody BACK 2026-11-30 (gap 10-10→11-29), record when sent, never ask; gym machine = Tanita MC-780MA, all scans on it (muscle mass ≠ SMM); scans 09-27 25.5 %, 11-29 90.3 kg 24.5 % (full segmental); lean ≈ 68 kg; BF scale/DEXA researched & declined 2026-10-23
 - [Performance first](performance-first.md) — main goal = body in good shape; judge the cut by strength/cardio/recovery before the scale; performance drop alone → slow the cut
 - [Christmas party 2026](event-christmas-party-2026.md) — Fri 12-04 dress-up; projection 10-25: ~87 kg at plan pace, ~85.2 kg at the 0.7 %/wk cap (ceiling, not a target)
 - [Evidence-only answers](evidence-only-answers.md) — STANDING RULE 10-27: every answer cites verified research (paper, design, n, how measured); never common sense/model memory; no evidence → say so
