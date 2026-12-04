@@ -112,7 +112,7 @@ reaches 12 clean reps.
 ⭐ **Running adopted, his own way (Darren, 2026-12-04):** HIIT runs **ONLY on the no-lifting days: Mon, Wed or
 Fri mornings** (Darren, 12-04: "not on any day"), instead of the walk, **not every time, only when he feels okay**.
 Lifting days (Tue/Thu/Sat/Sun) keep a walk; a short speed-up inside a walk (e.g. Thu 11-26, Garmin "run" 11.8 min in 6
-bits) is NOT a run — don't count it as one. 12-02 was his first real HIIT run in > 30 days (last real runs 10-09 3.3 km,
+bits) is NOT a run — don't count it as one. **12-02 = his FIRST session on the treadmill HIIT program (Darren confirmed)**, and his first real run in > 30 days (last real runs 10-09 3.3 km,
 10-17 8.35 km). ⭐ **He uses the treadmill's built-in HIIT program (Darren, 12-04): it changes speed AND incline every 2 min** —
 so it is long-interval HIIT (fits Wen 2019's ≥ 2-min intervals), not a continuous tempo run, and **overall avg pace is
 NOT comparable between sessions** (incline varies); compare HR only within the same program and level. 4×4 not needed.
