@@ -117,8 +117,9 @@ Sessions so far: Wed 12-02
 28 min @ 7:57/km avg HR 149 / max 172; Fri 12-04 27 min @ 7:54/km avg 156 / max 185 (on 3.67 h sleep). HR 170–180+ is
 expected from these (he said so). Leg press rose the same week (e1RM 280 → 308), so no interference seen. Rules from
 the W49 mid-week review (12-04): run when he feels okay (no Garmin-sleep gate, [[garmin-sleep-unreliable]]); in-run brake:
-HR > 180 in a hard 2-min block → next block one program level lower, or walk it; hold 25–30 min for 2–3 weeks, any single run
-≤ +10 % over the 30-day longest (Brandt Frandsen 2025); hard part mostly 165–175, past 180 → ease off; never on Tue leg
+HR > 180 in a hard 2-min block → next block one program level lower, or walk it (180 ≈ 96–98 % HRmax = past the 90–95 % band Helgerud
+2007 tested; not a proven danger line — no verified evidence either way, told him so 12-04); no fixed 30-min cap (the
+"hold 2–3 weeks" was my caution, withdrawn 12-04): any single run ≤ +10 % over the 30-day longest (Brandt Frandsen 2025); hard part mostly 165–175, past 180 → ease off; never on Tue leg
 day. Cooper test optional, not pushed.
 Evidence: [[evidence-running-vo2max-concurrent]].
 
