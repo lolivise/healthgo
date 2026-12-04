@@ -13,3 +13,4 @@ reach 81 kg". Each answer is filed here; the claims someone else made live in `.
 
 | Date | Question | Answer | File |
 |---|---|---|---|
+| 2026-12-04 | 變強練更重，同一堂會多燒很多 kcal 嗎？ | 照原計畫就好：加重只多約 20 kcal 內 | [2026-12-04-heavier-load-session-kcal.md](2026-12-04-heavier-load-session-kcal.md) |
