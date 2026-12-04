@@ -8,7 +8,7 @@
     "is_uber_enabled": false,
     "name_en": "Kai Shi Oolong tea(no sugar)",
     "name_zh": "開喜烏龍茶(無糖)",
-    "order": 11,
+    "order": 12,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/001fce51-883f-4aea-8445-5f7ef40f5f36-1794993957956.jpeg",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -22,7 +22,7 @@
     "is_uber_enabled": true,
     "name_en": "Pan-Fried Egg",
     "name_zh": "煎蛋",
-    "order": 33,
+    "order": 7,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/01cb274f-38ce-4558-8b8a-73941c5663d6-1778926162684.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -36,7 +36,7 @@
     "is_uber_enabled": false,
     "name_en": "Sweet Green Tea",
     "name_zh": "生活泡沫綠茶",
-    "order": 21,
+    "order": 23,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/038f785c-5a47-47a2-894d-57fd2cd9cd61-1784015059879.jpeg",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -66,8 +66,8 @@
     "name_zh": "大腸麵線",
     "order": 56,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/0d19d247-cef9-4392-a96e-adbff1762270-1778235777749.jpeg",
-    "remaining_count": 0,
-    "status": "SOLD_OUT"
+    "remaining_count": null,
+    "status": "ACTIVE"
   },
   {
     "category_id": "24f34c35-0c42-470b-aa26-b47d2c1313f4",
@@ -120,7 +120,7 @@
     "is_uber_enabled": false,
     "name_en": "Uni-President Milk Tea",
     "name_zh": "麥香奶茶",
-    "order": 19,
+    "order": 21,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/1678402e-8211-417d-b4a1-6aaf9e3d75bd-1780930583419.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -196,6 +196,20 @@
     "status": "ACTIVE"
   },
   {
+    "category_id": "24f34c35-0c42-470b-aa26-b47d2c1313f4",
+    "description_en": "shaved ice",
+    "description_product_id": null,
+    "description_zh": "剉冰",
+    "id": "2050128e-0e7e-438d-9eb6-286b0a75e689",
+    "is_uber_enabled": false,
+    "name_en": "shaved ice",
+    "name_zh": "剉冰",
+    "order": 122,
+    "photo_url": null,
+    "remaining_count": null,
+    "status": "ACTIVE"
+  },
+  {
     "category_id": "45db5242-71bf-4799-a797-57da2d563dfb",
     "description_en": "A classic Taiwanese hot pot featuring a savory broth filled with assorted ingredients such as pork rolls, tofu, enoki mushrooms, king oyster mushrooms, napa cabbage, and egg.",
     "description_product_id": "297aea7c-2ca7-461a-bffb-a5965710e3b7",
@@ -218,7 +232,7 @@
     "is_uber_enabled": true,
     "name_en": "Taiwanese Minced Pork Rice",
     "name_zh": "肉燥飯",
-    "order": 29,
+    "order": 4,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/2d78d542-81c5-410a-bd88-004efb9de82d-1778848624830.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -232,7 +246,7 @@
     "is_uber_enabled": false,
     "name_en": "Coke Zero",
     "name_zh": "無糖可樂",
-    "order": 13,
+    "order": 15,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/3030deb8-2e80-4c51-ae68-6b2c4a69dd6c-1780930753406.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -302,7 +316,7 @@
     "is_uber_enabled": false,
     "name_en": "Coke",
     "name_zh": "可樂",
-    "order": 12,
+    "order": 14,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/41688d4a-c5fb-4941-96e1-4a04089bb4c4-1780930762025.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -344,7 +358,7 @@
     "is_uber_enabled": true,
     "name_en": "HeySong Sarsaparilla",
     "name_zh": "黑松沙士",
-    "order": 15,
+    "order": 17,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/470d53c2-eba0-49bd-aeb6-f09955dd38f6-1780930461872.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -386,7 +400,7 @@
     "is_uber_enabled": false,
     "name_en": "itoen green tea no sugar",
     "name_zh": "伊藤園無糖綠茶",
-    "order": 7,
+    "order": 8,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/516c7a32-dc78-4470-a633-b762e5b58f0d-1780931545748.jpeg",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -456,7 +470,7 @@
     "is_uber_enabled": false,
     "name_en": " bottled water",
     "name_zh": "瓶裝水",
-    "order": 22,
+    "order": 24,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/6ba9d8d0-2154-4d62-98a4-f0adb752fcf1-1784792685790.webp",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -498,7 +512,7 @@
     "is_uber_enabled": true,
     "name_en": "Steamed Rice",
     "name_zh": "白飯",
-    "order": 31,
+    "order": 5,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/7c745f8f-01b3-484a-bc47-62372a948246-1778853240757.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -512,7 +526,7 @@
     "is_uber_enabled": false,
     "name_en": "itoen golden Oolong Tea",
     "name_zh": "伊藤園黃金烏龍茶",
-    "order": 9,
+    "order": 10,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/8372b4cb-b575-456f-93d4-1cd27ffc2943-1780930239493.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -568,7 +582,7 @@
     "is_uber_enabled": false,
     "name_en": "Sprite",
     "name_zh": "雪碧",
-    "order": 14,
+    "order": 16,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/92cc3620-942c-4e30-8e73-c6f419baf54e-1780930774801.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -627,7 +641,7 @@
     "order": 103,
     "photo_url": null,
     "remaining_count": null,
-    "status": "UNAVAILABLE"
+    "status": "ACTIVE"
   },
   {
     "category_id": "bfd62040-2d65-42b9-a953-369d0f9843fc",
@@ -640,6 +654,20 @@
     "name_zh": "鐵板麵",
     "order": 51,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/9dd57a51-a51b-47f4-85b6-e946693d45b1-1778844556026.png",
+    "remaining_count": null,
+    "status": "ACTIVE"
+  },
+  {
+    "category_id": "40c389c2-dbf0-411c-ad30-c3c39b7e397a",
+    "description_en": "Ito-En Jin Xuan Oolong Tea",
+    "description_product_id": null,
+    "description_zh": "伊藤園 金萱烏龍",
+    "id": "9eaf4856-f8d9-4578-a9e1-19410bb67e94",
+    "is_uber_enabled": false,
+    "name_en": "Ito-En Jin Xuan Oolong Tea",
+    "name_zh": "伊藤園 金萱烏龍",
+    "order": 7,
+    "photo_url": null,
     "remaining_count": null,
     "status": "ACTIVE"
   },
@@ -666,7 +694,7 @@
     "is_uber_enabled": false,
     "name_en": "Cafe Plaza",
     "name_zh": "咖啡廣場",
-    "order": 17,
+    "order": 19,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/a38f845d-0a00-48f6-98d2-b771cef52e74-1794993913570.jpeg",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -680,7 +708,7 @@
     "is_uber_enabled": true,
     "name_en": "Stir-Fried Vegetables",
     "name_zh": "炒青菜",
-    "order": 105,
+    "order": 8,
     "photo_url": null,
     "remaining_count": null,
     "status": "ACTIVE"
@@ -722,7 +750,7 @@
     "is_uber_enabled": true,
     "name_en": "Braised Bai Ye Tofu",
     "name_zh": "滷百頁豆腐",
-    "order": 32,
+    "order": 6,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/ac604fdc-6a80-42a8-9a18-52dce485c0f9-1778924137763.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -778,7 +806,7 @@
     "is_uber_enabled": false,
     "name_en": "Sweet Black Tea",
     "name_zh": "生活泡沫紅茶",
-    "order": 20,
+    "order": 22,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/b7215540-111d-48a0-ac86-07a10724fd92-1784014967258.jpeg",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -812,6 +840,20 @@
     "status": "ACTIVE"
   },
   {
+    "category_id": "e53961d3-dc90-4c05-bfa9-dfe9a58f3c22",
+    "description_en": "Taiwanese Cold Noodles",
+    "description_product_id": null,
+    "description_zh": "台式涼麵",
+    "id": "bd1c06c2-522d-42f0-af5b-ab68bb822818",
+    "is_uber_enabled": false,
+    "name_en": "Taiwanese Cold Noodles",
+    "name_zh": "台式涼麵",
+    "order": 2,
+    "photo_url": null,
+    "remaining_count": null,
+    "status": "ACTIVE"
+  },
+  {
     "category_id": "845337e3-cace-4f36-a855-b4cb08c2b9ac",
     "description_en": "Made with delicate vermicelli, the soup is light and naturally sweet, showcasing traditional Taiwanese home-style flavours with a smooth, tender texture.",
     "description_product_id": "3e0c309f-529e-4fa2-a25a-488dcba47493",
@@ -834,7 +876,7 @@
     "is_uber_enabled": false,
     "name_en": "Oi Ocha Hojicha Tea",
     "name_zh": "伊藤園焙茶",
-    "order": 8,
+    "order": 9,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/bec922ab-9870-477f-9378-76258fa10f4d-1780929765765.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -848,7 +890,7 @@
     "is_uber_enabled": false,
     "name_en": "Kai Shi Oolong tea(sugar)",
     "name_zh": "開喜烏龍茶(有糖)",
-    "order": 10,
+    "order": 11,
     "photo_url": null,
     "remaining_count": null,
     "status": "ACTIVE"
@@ -876,7 +918,7 @@
     "is_uber_enabled": true,
     "name_en": "Apple Sidra",
     "name_zh": "蘋果西打",
-    "order": 16,
+    "order": 18,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/c99409d1-fd23-41fd-87cd-12829eb3857a-1780930488148.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -918,7 +960,7 @@
     "is_uber_enabled": true,
     "name_en": "Milkfish(I)",
     "name_zh": "煎虱目魚",
-    "order": 9,
+    "order": 3,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/d03b71d3-4d84-4133-8678-b22be05bbd25-1778852426553.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -932,7 +974,7 @@
     "is_uber_enabled": true,
     "name_en": "Taiwanese style noodle",
     "name_zh": "大麵炒",
-    "order": 4,
+    "order": 1,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/d0c02ac3-70e9-4644-b2c5-9fbf71da9b57-1778930667253.png",
     "remaining_count": null,
     "status": "ACTIVE"
@@ -980,6 +1022,20 @@
     "status": "ACTIVE"
   },
   {
+    "category_id": "40c389c2-dbf0-411c-ad30-c3c39b7e397a",
+    "description_en": "PH9.0 alkaline water",
+    "description_product_id": null,
+    "description_zh": "PH9.0 鹼性水",
+    "id": "ddfb25e2-3715-48ea-9c6f-ff623f6a54ba",
+    "is_uber_enabled": false,
+    "name_en": "PH9.0 alkaline water",
+    "name_zh": "PH9.0 鹼性水",
+    "order": 13,
+    "photo_url": null,
+    "remaining_count": null,
+    "status": "ACTIVE"
+  },
+  {
     "category_id": "845337e3-cace-4f36-a855-b4cb08c2b9ac",
     "description_en": "Crispy Taiwanese-style chicken cutlet served atop a bowl of silky mee sua noodles simmered in a rich broth infused.",
     "description_product_id": "7d46826a-db14-4df0-90f2-1841df9963fe",
@@ -1016,7 +1072,7 @@
     "is_uber_enabled": false,
     "name_en": "Uni-President black tea",
     "name_zh": "麥香紅茶",
-    "order": 18,
+    "order": 20,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/e5ac107d-bd02-4ec8-8b3e-0a01d858e86e-1780930552309.png",
     "remaining_count": null,
     "status": "UNAVAILABLE"

@@ -2,33 +2,35 @@
   "alerts_sent": {
     "loss_fast": "2026-10-09",
     "menu_unmapped:Beef tri tips /牛臀三角,沙茶醬,空心菜": "2026-10-16",
+    "menu_unmapped:中國麻醬": "2026-12-04",
     "menu_unmapped:芋圓(EMMA)": "2026-11-01"
   },
-  "complete_through": "2026-11-26",
+  "complete_through": "2026-12-03",
   "inbox_last_id": 26,
   "last_login_attempt_at": "2026-10-09T11:22:07+08:00",
   "last_login_result": "ok",
   "last_pull": {
-    "at": "2026-11-27T11:28:01+08:00",
+    "at": "2026-12-04T10:22:44+08:00",
     "garmin": "ok",
     "garmin_window": [
-      "2026-11-19",
-      "2026-11-27"
+      "2026-11-24",
+      "2026-12-04"
     ],
-    "inbox_last_id": 24
+    "inbox_last_id": 26
   },
-  "last_sync_at": "2026-11-27T11:29:45+08:00",
+  "last_sync_at": "2026-12-04T10:24:56+08:00",
   "last_sync_window": [
-    "2026-11-19",
-    "2026-11-27"
+    "2026-11-24",
+    "2026-12-04"
   ],
   "menu_hash": {
-    "cargill-cafe": "17ff7258875e46a6b41da57755f4fd9ef7b79a75e7c09f47c32b819f11e6b302"
+    "cargill-cafe": "4a385f35d86325e5706c48ed681eb18f5c93f56642f6f8f838f08ba988de9aef"
   },
   "menu_unmapped": {
     "cargill-cafe": [
       "Beef tri tips /牛臀三角",
       "三色蒟蒻",
+      "中國麻醬",
       "椒鹽粉",
       "沙茶醬",
       "當歸",

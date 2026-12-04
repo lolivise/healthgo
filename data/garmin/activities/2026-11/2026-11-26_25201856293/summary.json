@@ -7,7 +7,8 @@
     "restricted": false,
     "trimmable": true,
     "typeId": 18,
-    "typeKey": "treadmill_running"
+    "typeKey": "treadmill_running",
+    "usesConnectedGps": false
   },
   "activityUUID": "cee3503e-0de6-47f6-a83b-9fe930e4d927",
   "aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_FITNESS_2",
@@ -150,10 +151,10 @@
     "SCOPE_CONNECT_READ",
     "SCOPE_GCX_PET_READ",
     "SCOPE_GOLF_API_READ",
-    "SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
     "SCOPE_GCX_PET_WRITE",
     "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
     "SCOPE_DIVE_API_WRITE",
+    "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
     "SCOPE_DIVE_API_READ",
     "SCOPE_DI_OAUTH_2_CLIENT_READ",
     "SCOPE_CONNECT_WRITE",

@@ -808,6 +808,30 @@
       ]
     },
     {
+      "addon_id": "6ca9e7e3-d5ea-4499-be05-44a2fdbe0c0c",
+      "breakdown": [],
+      "combo_id": "5f60d574-f449-48aa-869b-6b17eddc91bf",
+      "coverage": null,
+      "fried_flag": false,
+      "has_oil": false,
+      "menu_items": [
+        "shaved ice"
+      ],
+      "name_en": "Condensed Milk",
+      "name_zh": "煉乳",
+      "nutrition": null,
+      "oil_allowance_g": 0.0,
+      "oil_reason": null,
+      "pan_fried_flag": false,
+      "price": 1.0,
+      "qty": null,
+      "source": null,
+      "unit": null,
+      "warnings": [
+        "no_source"
+      ]
+    },
+    {
       "addon_id": "73dec49c-e39e-489e-903f-f4c33ab3e9f5",
       "breakdown": [
         {
@@ -1036,7 +1060,8 @@
       "fried_flag": false,
       "has_oil": false,
       "menu_items": [
-        "Tofu Pudding"
+        "Tofu Pudding",
+        "shaved ice"
       ],
       "name_en": "Red bean",
       "name_zh": "蜜紅豆",
@@ -1060,7 +1085,7 @@
       "addon_id": "1ea00962-4e9a-4a04-b556-fcbe833feb37",
       "breakdown": [
         {
-          "grams": 1.0,
+          "grams": 19800.0,
           "id": "8bfa3a16-a049-4bc7-a57c-ddae85d1770c",
           "label": "花豆"
         }
@@ -1070,22 +1095,23 @@
       "fried_flag": false,
       "has_oil": false,
       "menu_items": [
-        "Tofu Pudding"
+        "Tofu Pudding",
+        "shaved ice"
       ],
       "name_en": "Pinto bean",
       "name_zh": "花豆",
       "nutrition": {
-        "carb": 0.4,
+        "carb": 8613.0,
         "fat": 0.0,
-        "grams": 1.0,
-        "kcal": 2.0,
-        "protein": 0.1
+        "grams": 19800.0,
+        "kcal": 40392.0,
+        "protein": 1504.8
       },
       "oil_allowance_g": 0.0,
       "oil_reason": null,
       "pan_fried_flag": false,
       "price": 0.0,
-      "qty": 1.0,
+      "qty": 19800.0,
       "source": "ingredient",
       "unit": "g",
       "warnings": []
@@ -1094,7 +1120,7 @@
       "addon_id": "e7db0792-2da6-4d17-9e3f-0f6cb327f1d5",
       "breakdown": [
         {
-          "grams": 1.0,
+          "grams": 19800.0,
           "id": "994e7abf-a93e-4b2f-a6e3-11382fea0026",
           "label": "蜜綠豆"
         }
@@ -1104,22 +1130,23 @@
       "fried_flag": false,
       "has_oil": false,
       "menu_items": [
-        "Tofu Pudding"
+        "Tofu Pudding",
+        "shaved ice"
       ],
       "name_en": "Mung Bean",
       "name_zh": "蜜綠豆",
       "nutrition": {
-        "carb": 0.4,
+        "carb": 8613.0,
         "fat": 0.0,
-        "grams": 1.0,
-        "kcal": 2.0,
-        "protein": 0.1
+        "grams": 19800.0,
+        "kcal": 40392.0,
+        "protein": 1504.8
       },
       "oil_allowance_g": 0.0,
       "oil_reason": null,
       "pan_fried_flag": false,
       "price": 0.0,
-      "qty": 1.0,
+      "qty": 19800.0,
       "source": "ingredient",
       "unit": "g",
       "warnings": []
@@ -1138,7 +1165,8 @@
       "fried_flag": false,
       "has_oil": false,
       "menu_items": [
-        "Tofu Pudding"
+        "Tofu Pudding",
+        "shaved ice"
       ],
       "name_en": "Taro",
       "name_zh": "芋頭",
@@ -1172,7 +1200,8 @@
       "fried_flag": false,
       "has_oil": false,
       "menu_items": [
-        "Tofu Pudding"
+        "Tofu Pudding",
+        "shaved ice"
       ],
       "name_en": "Rainbow Jelly",
       "name_zh": "三色蒟蒻",
@@ -1196,12 +1225,12 @@
       "addon_id": "4851c261-327d-4ffa-8927-4653475638a2",
       "breakdown": [
         {
-          "grams": 0.7,
+          "grams": 250.0,
           "id": "3ec9aed8-e2ec-4de1-a319-1440d5c840db",
           "label": "芋圓粉"
         },
         {
-          "grams": 0.3,
+          "grams": 100.0,
           "id": "ea366c23-a6c9-4ad7-ad8d-1359e3e74aa1",
           "label": "水"
         }
@@ -1211,22 +1240,23 @@
       "fried_flag": false,
       "has_oil": false,
       "menu_items": [
-        "Tofu Pudding"
+        "Tofu Pudding",
+        "shaved ice"
       ],
       "name_en": "Mixed Taro ball",
       "name_zh": "芋圓",
       "nutrition": {
-        "carb": 0.6,
-        "fat": 0.0,
-        "grams": 1.0,
-        "kcal": 2.6,
-        "protein": 0.0
+        "carb": 213.8,
+        "fat": 0.5,
+        "grams": 350.0,
+        "kcal": 895.0,
+        "protein": 2.5
       },
       "oil_allowance_g": 0.0,
       "oil_reason": null,
       "pan_fried_flag": false,
       "price": 0.0,
-      "qty": 1.0,
+      "qty": 350.0,
       "source": "component",
       "unit": "g",
       "warnings": []
@@ -1250,7 +1280,8 @@
       "fried_flag": false,
       "has_oil": false,
       "menu_items": [
-        "Tofu Pudding"
+        "Tofu Pudding",
+        "shaved ice"
       ],
       "name_en": "Pearl",
       "name_zh": "珍珠",
@@ -1269,6 +1300,31 @@
       "source": "product",
       "unit": null,
       "warnings": []
+    },
+    {
+      "addon_id": "b3211d84-7d80-4c29-8e33-4d0db8b08fce",
+      "breakdown": [],
+      "combo_id": "a5d0ddae-2aec-4044-8682-cbf3a3e8144f",
+      "coverage": null,
+      "fried_flag": false,
+      "has_oil": false,
+      "menu_items": [
+        "Tofu Pudding",
+        "shaved ice"
+      ],
+      "name_en": "Sweet Potato",
+      "name_zh": "蜜地瓜",
+      "nutrition": null,
+      "oil_allowance_g": 0.0,
+      "oil_reason": null,
+      "pan_fried_flag": false,
+      "price": 0.0,
+      "qty": null,
+      "source": null,
+      "unit": null,
+      "warnings": [
+        "no_source"
+      ]
     },
     {
       "addon_id": "cd7c7631-3e60-4dbd-8ad1-442f720cb779",
@@ -1676,6 +1732,94 @@
       "warnings": [],
       "yield": 1.0,
       "yield_unit": "份"
+    },
+    {
+      "batch": {
+        "carb": 483.9,
+        "fat": 45.3,
+        "kcal": 2487.2,
+        "protein": 52.9
+      },
+      "batch_g": 3000.0,
+      "breakdown": [
+        {
+          "grams": 1200.0,
+          "id": "ea366c23-a6c9-4ad7-ad8d-1359e3e74aa1",
+          "label": "水"
+        },
+        {
+          "grams": 900.0,
+          "id": "a5c380f0-6eba-44d0-94e5-c30e37e859ea",
+          "label": "中國麻醬"
+        },
+        {
+          "grams": 414.0,
+          "id": "d83b701a-bd64-4b39-a5c5-bf4d4a9a8e11",
+          "label": "金味王醬油"
+        },
+        {
+          "grams": 360.0,
+          "id": "b36b081f-98c7-43ad-a547-21992a791873",
+          "label": "糖"
+        },
+        {
+          "grams": 180.0,
+          "id": "9eb22b82-3d22-49de-8a00-c7d4fbb9187e",
+          "label": "蒜頭"
+        },
+        {
+          "grams": 99.0,
+          "id": "359bb538-4495-4b2e-95b8-d3fcb259d9d9",
+          "label": "烏醋"
+        },
+        {
+          "grams": 90.9,
+          "id": "27c05a31-1d11-451f-aff5-cdb4b731b40d",
+          "label": "白醋"
+        },
+        {
+          "grams": 45.0,
+          "id": "11bdb31c-da8d-4502-9961-0c34ff3d590b",
+          "label": "花椒辣油"
+        },
+        {
+          "grams": 18.0,
+          "id": "9d002521-acd0-461d-acfe-dd500c9cf32c",
+          "label": "味精"
+        },
+        {
+          "grams": 9.0,
+          "id": "d15390ed-93e6-491e-9cc5-c9107c2a5a98",
+          "label": "鹽"
+        }
+      ],
+      "component_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+      "coverage": 0.729,
+      "fried_flag": false,
+      "has_oil": true,
+      "label": "劉老師涼麵醬",
+      "oil_allowance_g": 0.0,
+      "oil_reason": null,
+      "pan_fried_flag": false,
+      "per100g": {
+        "carb": 16.1,
+        "fat": 1.5,
+        "kcal": 82.9,
+        "protein": 1.8
+      },
+      "per_serve": {
+        "carb": 9.7,
+        "fat": 0.9,
+        "kcal": 49.7,
+        "protein": 1.1
+      },
+      "serve_g": 60.0,
+      "used_in_products": 1,
+      "warnings": [
+        "assumed_density: 劉老師涼麵醬 [ml]"
+      ],
+      "yield": 3000.0,
+      "yield_unit": "ml"
     },
     {
       "batch": {
@@ -2503,72 +2647,6 @@
     },
     {
       "batch": {
-        "carb": 156.3,
-        "fat": 156.8,
-        "kcal": 2215.7,
-        "protein": 51.8
-      },
-      "batch_g": 1000.0,
-      "breakdown": [
-        {
-          "grams": 400.0,
-          "id": "ea366c23-a6c9-4ad7-ad8d-1359e3e74aa1",
-          "label": "水"
-        },
-        {
-          "grams": 172.5,
-          "id": "bb4ed411-6c6c-4752-8527-c0288cc3c8cb",
-          "label": "金蘭醬油"
-        },
-        {
-          "grams": 160.0,
-          "id": "3165b244-8543-484f-ba7f-39d50bc3d663",
-          "label": "胡麻醬"
-        },
-        {
-          "grams": 160.0,
-          "id": "6fdbcc25-468a-4adc-8aaa-bee20253c594",
-          "label": "麻醬40g"
-        },
-        {
-          "grams": 80.0,
-          "id": "b36b081f-98c7-43ad-a547-21992a791873",
-          "label": "糖"
-        },
-        {
-          "grams": 30.3,
-          "id": "27c05a31-1d11-451f-aff5-cdb4b731b40d",
-          "label": "白醋"
-        },
-        {
-          "grams": 22.0,
-          "id": "359bb538-4495-4b2e-95b8-d3fcb259d9d9",
-          "label": "烏醋"
-        }
-      ],
-      "component_id": "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d",
-      "coverage": 1.0,
-      "fried_flag": false,
-      "has_oil": false,
-      "label": "涼麵醬",
-      "oil_allowance_g": 0.0,
-      "oil_reason": null,
-      "pan_fried_flag": false,
-      "per100g": {
-        "carb": 15.6,
-        "fat": 15.7,
-        "kcal": 221.6,
-        "protein": 5.2
-      },
-      "per_serve": null,
-      "serve_g": null,
-      "used_in_products": 0,
-      "warnings": [],
-      "yield": 1000.0,
-      "yield_unit": "g"
-    },
-    {
-      "batch": {
         "carb": 259.6,
         "fat": 187.0,
         "kcal": 2900.8,
@@ -2626,14 +2704,9 @@
         "kcal": 266.4,
         "protein": 5.1
       },
-      "per_serve": {
-        "carb": 10.5,
-        "fat": 7.6,
-        "kcal": 117.2,
-        "protein": 2.3
-      },
-      "serve_g": 44.0,
-      "used_in_products": 1,
+      "per_serve": null,
+      "serve_g": null,
+      "used_in_products": 0,
       "warnings": [],
       "yield": 990.0,
       "yield_unit": "ml"
@@ -8732,6 +8805,30 @@
       "warnings": []
     },
     {
+      "breakdown": [],
+      "category": "Snacks",
+      "coverage": null,
+      "fried_flag": false,
+      "has_oil": false,
+      "menu_item_id": "bd1c06c2-522d-42f0-af5b-ab68bb822818",
+      "name_en": "Taiwanese Cold Noodles",
+      "name_zh": "台式涼麵",
+      "nutrition": null,
+      "oil_allowance_g": 0.0,
+      "oil_reason": null,
+      "pan_fried_flag": false,
+      "price": 9.0,
+      "product_id": null,
+      "retail": false,
+      "status": "ACTIVE",
+      "variant_id": "28d7531c-334f-437e-bbb9-3a1d10eff663",
+      "variant_label": "Taiwanese Cold Noodles",
+      "variant_label_zh": "台式涼麵",
+      "warnings": [
+        "no_recipe"
+      ]
+    },
+    {
       "breakdown": [
         {
           "grams": 75.0,
@@ -10636,6 +10733,30 @@
       "warnings": []
     },
     {
+      "breakdown": [],
+      "category": "Drinks",
+      "coverage": null,
+      "fried_flag": false,
+      "has_oil": false,
+      "menu_item_id": "9eaf4856-f8d9-4578-a9e1-19410bb67e94",
+      "name_en": "Ito-En Jin Xuan Oolong Tea",
+      "name_zh": "伊藤園 金萱烏龍",
+      "nutrition": null,
+      "oil_allowance_g": 0.0,
+      "oil_reason": null,
+      "pan_fried_flag": false,
+      "price": 4.0,
+      "product_id": null,
+      "retail": false,
+      "status": "ACTIVE",
+      "variant_id": "8e298aae-4eca-48b2-b630-6edc233650bd",
+      "variant_label": "Ito-En Jin Xuan Oolong Tea",
+      "variant_label_zh": "伊藤園 金萱烏龍",
+      "warnings": [
+        "no_recipe"
+      ]
+    },
+    {
       "breakdown": [
         {
           "grams": 330.0,
@@ -10781,6 +10902,30 @@
       "variant_id": "32c1214c-d6d2-44df-b793-6b4e2a3e78bf",
       "variant_label": "Kai Shi Oolong tea(no sugar)",
       "variant_label_zh": "開喜烏龍茶(無糖)",
+      "warnings": [
+        "no_recipe"
+      ]
+    },
+    {
+      "breakdown": [],
+      "category": "Drinks",
+      "coverage": null,
+      "fried_flag": false,
+      "has_oil": false,
+      "menu_item_id": "ddfb25e2-3715-48ea-9c6f-ff623f6a54ba",
+      "name_en": "PH9.0 alkaline water",
+      "name_zh": "PH9.0 鹼性水",
+      "nutrition": null,
+      "oil_allowance_g": 0.0,
+      "oil_reason": null,
+      "pan_fried_flag": false,
+      "price": 4.0,
+      "product_id": null,
+      "retail": false,
+      "status": "ACTIVE",
+      "variant_id": "14c4556c-c103-450c-bdac-2dba0493b9de",
+      "variant_label": "PH9.0 alkaline water",
+      "variant_label_zh": "PH9.0 鹼性水",
       "warnings": [
         "no_recipe"
       ]
@@ -11208,6 +11353,30 @@
       "warnings": []
     },
     {
+      "breakdown": [],
+      "category": "Dessert",
+      "coverage": null,
+      "fried_flag": false,
+      "has_oil": false,
+      "menu_item_id": "2050128e-0e7e-438d-9eb6-286b0a75e689",
+      "name_en": "shaved ice",
+      "name_zh": "剉冰",
+      "nutrition": null,
+      "oil_allowance_g": 0.0,
+      "oil_reason": null,
+      "pan_fried_flag": false,
+      "price": 10.0,
+      "product_id": null,
+      "retail": false,
+      "status": "ACTIVE",
+      "variant_id": "68731ee5-fb61-4fc6-aaa7-d58342581045",
+      "variant_label": "shaved ice",
+      "variant_label_zh": "剉冰",
+      "warnings": [
+        "no_recipe"
+      ]
+    },
+    {
       "breakdown": [
         {
           "grams": 600.0,
@@ -11460,15 +11629,15 @@
   "shop": "cargill-cafe",
   "summary": {
     "counts": {
-      "addons": 40,
+      "addons": 42,
       "components": 87,
-      "dishes": 95,
+      "dishes": 99,
       "dishes_fully_covered": 72,
       "dishes_with_grams": 80,
-      "ingredients": 291,
+      "ingredients": 293,
       "ingredients_mapped": 264,
       "linked": 80,
-      "unlinked": 15
+      "unlinked": 19
     },
     "hidden": 1,
     "missing_unit_weights": [],
@@ -11478,7 +11647,14 @@
       "orphan_edges": [
         "2f44ed7c-79a2-4e49-8b5d-7e61ebda8116->dd36d70e-eb8e-46de-b5b9-cd1f31eac3da",
         "a77eb75d-e0b1-4292-ad34-59ffc5478ce1->515a3437-6caa-48ca-94dd-86d247127cb6",
-        "a77eb75d-e0b1-4292-ad34-59ffc5478ce1->ba904d39-702d-41f0-a914-dbbfd2f0081c"
+        "a77eb75d-e0b1-4292-ad34-59ffc5478ce1->ba904d39-702d-41f0-a914-dbbfd2f0081c",
+        "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d->27c05a31-1d11-451f-aff5-cdb4b731b40d",
+        "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d->3165b244-8543-484f-ba7f-39d50bc3d663",
+        "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d->359bb538-4495-4b2e-95b8-d3fcb259d9d9",
+        "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d->6fdbcc25-468a-4adc-8aaa-bee20253c594",
+        "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d->b36b081f-98c7-43ad-a547-21992a791873",
+        "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d->bb4ed411-6c6c-4752-8527-c0288cc3c8cb",
+        "d73d0a0e-8e3e-4c58-be35-89dd4dbe139d->ea366c23-a6c9-4ad7-ad8d-1359e3e74aa1"
       ],
       "unit_mismatches": [],
       "zero_yields": []
@@ -11557,6 +11733,11 @@
         "label": "薑母鴨藥材包"
       },
       {
+        "grams_used_total": 18.0,
+        "id": "a5c380f0-6eba-44d0-94e5-c30e37e859ea",
+        "label": "中國麻醬"
+      },
+      {
         "grams_used_total": 16.7,
         "id": "9bed14ff-11b7-4529-93c9-f52d0179f60a",
         "label": "統一布丁粉"
@@ -11583,5 +11764,5 @@
       }
     ]
   },
-  "synced_at": "2026-11-01T18:17+08:00"
+  "synced_at": "2026-12-04T10:25+08:00"
 }

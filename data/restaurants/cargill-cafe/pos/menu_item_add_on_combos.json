@@ -48,6 +48,14 @@
     "printed_individually": false
   },
   {
+    "id": "5f60d574-f449-48aa-869b-6b17eddc91bf",
+    "max": 0,
+    "menu_item_add_on_category_id": "bdf787dc-0151-48e4-8e2a-c1966fc1fb50",
+    "min": 0,
+    "order": 20,
+    "printed_individually": false
+  },
+  {
     "id": "65982c18-c86a-496d-a815-1d5d60dfe9ea",
     "max": 0,
     "menu_item_add_on_category_id": "ffc6b58f-bc1b-4403-b023-ccee117ef6ad",

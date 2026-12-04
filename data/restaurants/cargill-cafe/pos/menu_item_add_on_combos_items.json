@@ -87,7 +87,7 @@
     "status": "ACTIVE",
     "uber_price": null,
     "unit_type": "g",
-    "volume": "1.00"
+    "volume": "19800.00"
   },
   {
     "component_id": "9d6a5a72-642b-4604-91d9-b74bbbbe7b40",
@@ -267,7 +267,7 @@
     "status": "ACTIVE",
     "uber_price": null,
     "unit_type": "g",
-    "volume": "1.00"
+    "volume": "350.00"
   },
   {
     "component_id": "124c4aad-819b-4c07-9fa2-6f35e5a4ab3a",
@@ -325,6 +325,24 @@
   },
   {
     "component_id": null,
+    "id": "6ca9e7e3-d5ea-4499-be05-44a2fdbe0c0c",
+    "ingredient_id": null,
+    "is_uber_enabled": true,
+    "kitchen_ticket_text": "煉乳",
+    "menu_item_add_on_combo_id": "5f60d574-f449-48aa-869b-6b17eddc91bf",
+    "name_en": "Condensed Milk",
+    "name_zh": "煉乳",
+    "order": 0,
+    "price": "1.00",
+    "product_id": null,
+    "remaining_count": null,
+    "status": "ACTIVE",
+    "uber_price": null,
+    "unit_type": null,
+    "volume": null
+  },
+  {
+    "component_id": null,
     "id": "73dec49c-e39e-489e-903f-f4c33ab3e9f5",
     "ingredient_id": null,
     "is_uber_enabled": true,
@@ -336,7 +354,7 @@
     "price": "7.50",
     "product_id": "b2bf0ef5-9911-43b6-bbe9-8d69321a508c",
     "remaining_count": null,
-    "status": "UNAVAILABLE",
+    "status": "ACTIVE",
     "uber_price": null,
     "unit_type": null,
     "volume": null
@@ -523,6 +541,24 @@
   },
   {
     "component_id": null,
+    "id": "b3211d84-7d80-4c29-8e33-4d0db8b08fce",
+    "ingredient_id": null,
+    "is_uber_enabled": true,
+    "kitchen_ticket_text": "蜜地瓜",
+    "menu_item_add_on_combo_id": "a5d0ddae-2aec-4044-8682-cbf3a3e8144f",
+    "name_en": "Sweet Potato",
+    "name_zh": "蜜地瓜",
+    "order": 7,
+    "price": "0.00",
+    "product_id": null,
+    "remaining_count": null,
+    "status": "ACTIVE",
+    "uber_price": null,
+    "unit_type": null,
+    "volume": null
+  },
+  {
+    "component_id": null,
     "id": "bf00a668-2da5-46c7-a99c-eecae86ec695",
     "ingredient_id": "96a867a5-88a1-4988-b2df-ae8be985e9f0",
     "is_uber_enabled": true,
@@ -645,7 +681,7 @@
     "status": "ACTIVE",
     "uber_price": null,
     "unit_type": "g",
-    "volume": "1.00"
+    "volume": "19800.00"
   },
   {
     "component_id": null,

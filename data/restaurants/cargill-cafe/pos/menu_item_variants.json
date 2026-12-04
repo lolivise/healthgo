@@ -78,6 +78,19 @@
     "uber_price": "27.30"
   },
   {
+    "id": "14c4556c-c103-450c-bdac-2dba0493b9de",
+    "is_uber_enabled": false,
+    "kitchen_ticket_text": "PH9.0 鹼性水",
+    "menu_item_id": "ddfb25e2-3715-48ea-9c6f-ff623f6a54ba",
+    "name_en": "PH9.0 alkaline water",
+    "name_zh": "PH9.0 鹼性水",
+    "price": "4.00",
+    "product_id": null,
+    "remaining_count": null,
+    "status": "ACTIVE",
+    "uber_price": null
+  },
+  {
     "id": "160460f9-d379-4468-a94d-c21acb14052f",
     "is_uber_enabled": false,
     "kitchen_ticket_text": "米漿 (大)",
@@ -176,6 +189,19 @@
     "name_en": "Kai Shi Oolong tea(sugar)",
     "name_zh": "開喜烏龍茶(有糖)",
     "price": "4.00",
+    "product_id": null,
+    "remaining_count": null,
+    "status": "ACTIVE",
+    "uber_price": null
+  },
+  {
+    "id": "28d7531c-334f-437e-bbb9-3a1d10eff663",
+    "is_uber_enabled": false,
+    "kitchen_ticket_text": "台式涼麵",
+    "menu_item_id": "bd1c06c2-522d-42f0-af5b-ab68bb822818",
+    "name_en": "Taiwanese Cold Noodles",
+    "name_zh": "台式涼麵",
+    "price": "9.00",
     "product_id": null,
     "remaining_count": null,
     "status": "ACTIVE",
@@ -559,6 +585,19 @@
     "uber_price": "7.80"
   },
   {
+    "id": "68731ee5-fb61-4fc6-aaa7-d58342581045",
+    "is_uber_enabled": false,
+    "kitchen_ticket_text": "剉冰",
+    "menu_item_id": "2050128e-0e7e-438d-9eb6-286b0a75e689",
+    "name_en": "shaved ice",
+    "name_zh": "剉冰",
+    "price": "10.00",
+    "product_id": null,
+    "remaining_count": null,
+    "status": "ACTIVE",
+    "uber_price": null
+  },
+  {
     "id": "68e743eb-af2f-4bba-b613-4f782dabb82f",
     "is_uber_enabled": false,
     "kitchen_ticket_text": "炸排骨麵線",
@@ -726,6 +765,19 @@
     "remaining_count": null,
     "status": "ACTIVE",
     "uber_price": "24.70"
+  },
+  {
+    "id": "8e298aae-4eca-48b2-b630-6edc233650bd",
+    "is_uber_enabled": false,
+    "kitchen_ticket_text": "伊藤園 金萱烏龍",
+    "menu_item_id": "9eaf4856-f8d9-4578-a9e1-19410bb67e94",
+    "name_en": "Ito-En Jin Xuan Oolong Tea",
+    "name_zh": "伊藤園 金萱烏龍",
+    "price": "4.00",
+    "product_id": null,
+    "remaining_count": null,
+    "status": "ACTIVE",
+    "uber_price": null
   },
   {
     "id": "96936ca0-8f2c-4915-9aec-c1b3ae2fdc8a",

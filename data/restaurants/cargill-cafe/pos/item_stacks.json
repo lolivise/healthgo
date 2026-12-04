@@ -990,6 +990,15 @@
     "volume": "50.00"
   },
   {
+    "child_id": "6ef0f532-4252-4f89-9e38-2ed320179ff7",
+    "child_item_type": "INGREDIENT",
+    "id": "2ca311f1-fdf4-49ea-84a3-5411ae689178",
+    "parent_id": "b4096db2-7d05-4b47-a06c-11b67e9cab65",
+    "parent_item_type": "PRODUCT",
+    "unit_type": "瓶",
+    "volume": "1.00"
+  },
+  {
     "child_id": "10c89f1d-221b-45fd-9981-e216c126bdff",
     "child_item_type": "INGREDIENT",
     "id": "2ca41f76-482f-423f-ba95-714e66621956",
@@ -1458,6 +1467,15 @@
     "volume": "80.00"
   },
   {
+    "child_id": "9eb22b82-3d22-49de-8a00-c7d4fbb9187e",
+    "child_item_type": "INGREDIENT",
+    "id": "423be86c-deb1-46bd-8b86-bd7648dd8fc5",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "g",
+    "volume": "180.00"
+  },
+  {
     "child_id": "ea366c23-a6c9-4ad7-ad8d-1359e3e74aa1",
     "child_item_type": "INGREDIENT",
     "id": "4255eb64-dc84-4bb7-b87a-8d86bfb60f27",
@@ -1854,6 +1872,15 @@
     "volume": "50.00"
   },
   {
+    "child_id": "d83b701a-bd64-4b39-a5c5-bf4d4a9a8e11",
+    "child_item_type": "INGREDIENT",
+    "id": "52294121-2864-4e5f-8d8c-107cb174303d",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "ml",
+    "volume": "360.00"
+  },
+  {
     "child_id": "807d7ee6-379a-415d-bda0-371112928264",
     "child_item_type": "INGREDIENT",
     "id": "522c2184-d702-4fdb-a731-05613ab051f6",
@@ -1969,6 +1996,15 @@
     "parent_item_type": "COMPONENT",
     "unit_type": "g",
     "volume": "2500.00"
+  },
+  {
+    "child_id": "a5c380f0-6eba-44d0-94e5-c30e37e859ea",
+    "child_item_type": "INGREDIENT",
+    "id": "564f30e6-f9fc-42e2-ac39-a1d3832973ab",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "g",
+    "volume": "900.00"
   },
   {
     "child_id": "53df52db-eb71-4795-bf58-d6ae5e196651",
@@ -2122,6 +2158,15 @@
     "parent_item_type": "PRODUCT",
     "unit_type": "g",
     "volume": "50.00"
+  },
+  {
+    "child_id": "11bdb31c-da8d-4502-9961-0c34ff3d590b",
+    "child_item_type": "INGREDIENT",
+    "id": "5bde11e7-67ca-41f4-9a8c-e37e37bfab89",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "g",
+    "volume": "45.00"
   },
   {
     "child_id": "7b8eb2a3-f519-4840-b802-96d5e30b5720",
@@ -2320,6 +2365,15 @@
     "parent_item_type": "COMPONENT",
     "unit_type": "ml",
     "volume": "300.00"
+  },
+  {
+    "child_id": "27c05a31-1d11-451f-aff5-cdb4b731b40d",
+    "child_item_type": "INGREDIENT",
+    "id": "689ff938-445d-44c4-a08c-fdfb28e3d571",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "ml",
+    "volume": "90.00"
   },
   {
     "child_id": "57e11ab0-ae13-4208-a08a-2cfe79e807b1",
@@ -3204,6 +3258,15 @@
     "volume": "1100.00"
   },
   {
+    "child_id": "d15390ed-93e6-491e-9cc5-c9107c2a5a98",
+    "child_item_type": "INGREDIENT",
+    "id": "8caa90ab-abd3-4fc7-bac1-257e423347a3",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "g",
+    "volume": "9.00"
+  },
+  {
     "child_id": "ba904d39-702d-41f0-a914-dbbfd2f0081c",
     "child_item_type": "INGREDIENT",
     "id": "8cbf6c30-881c-45e8-bca5-fe91af9e32d5",
@@ -3265,6 +3328,15 @@
     "parent_item_type": "PRODUCT",
     "unit_type": "g",
     "volume": "250.00"
+  },
+  {
+    "child_id": "9d002521-acd0-461d-acfe-dd500c9cf32c",
+    "child_item_type": "INGREDIENT",
+    "id": "8e374eba-02ef-49cf-97ff-469401ff9456",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "g",
+    "volume": "18.00"
   },
   {
     "child_id": "4dd4d649-89fe-4a71-ba2c-ecc504629a79",
@@ -3870,15 +3942,6 @@
     "volume": "500.00"
   },
   {
-    "child_id": "69a7f208-c779-47e6-824e-b66b57daf3f6",
-    "child_item_type": "COMPONENT",
-    "id": "a67181b8-4e64-4a89-a3d2-91449624c154",
-    "parent_id": "2646adb7-4ac8-4592-8277-7930650b4d52",
-    "parent_item_type": "PRODUCT",
-    "unit_type": "ml",
-    "volume": "40.00"
-  },
-  {
     "child_id": "110f1c2c-d28f-4f0b-954c-6703c077997e",
     "child_item_type": "INGREDIENT",
     "id": "a6db0337-588c-466c-b064-2a15943cf9f5",
@@ -3904,6 +3967,15 @@
     "parent_item_type": "PRODUCT",
     "unit_type": "g",
     "volume": "170.00"
+  },
+  {
+    "child_id": "359bb538-4495-4b2e-95b8-d3fcb259d9d9",
+    "child_item_type": "INGREDIENT",
+    "id": "a777d128-8663-4b16-a918-6f32f778e6a2",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "ml",
+    "volume": "90.00"
   },
   {
     "child_id": "32ec46ff-53bd-4ef4-9370-7f5beaf9163c",
@@ -4354,6 +4426,15 @@
     "parent_item_type": "PRODUCT",
     "unit_type": "g",
     "volume": "10.00"
+  },
+  {
+    "child_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "child_item_type": "COMPONENT",
+    "id": "b8f60ef1-ab32-4045-a825-cf72a72b4f6b",
+    "parent_id": "2646adb7-4ac8-4592-8277-7930650b4d52",
+    "parent_item_type": "PRODUCT",
+    "unit_type": "ml",
+    "volume": "60.00"
   },
   {
     "child_id": "9eb22b82-3d22-49de-8a00-c7d4fbb9187e",
@@ -5038,6 +5119,15 @@
     "parent_item_type": "PRODUCT",
     "unit_type": "g",
     "volume": "50.00"
+  },
+  {
+    "child_id": "ea366c23-a6c9-4ad7-ad8d-1359e3e74aa1",
+    "child_item_type": "INGREDIENT",
+    "id": "d5e39f5c-fdec-4e6e-9e33-6d9ad5c552cb",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "ml",
+    "volume": "1200.00"
   },
   {
     "child_id": "7b8eb2a3-f519-4840-b802-96d5e30b5720",
@@ -5875,6 +5965,15 @@
     "parent_item_type": "COMPONENT",
     "unit_type": "ml",
     "volume": "60.00"
+  },
+  {
+    "child_id": "b36b081f-98c7-43ad-a547-21992a791873",
+    "child_item_type": "INGREDIENT",
+    "id": "fbedcfff-a224-401c-817d-5e6a4759e8d0",
+    "parent_id": "4db88c13-9507-4313-a57a-354024c95cd3",
+    "parent_item_type": "COMPONENT",
+    "unit_type": "g",
+    "volume": "360.00"
   },
   {
     "child_id": "4a35cfa0-4579-4871-8a2e-f198b95cbb9b",
