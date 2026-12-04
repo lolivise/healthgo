@@ -110,13 +110,16 @@ reaches 12 clean reps.
   any e1RM "drop" a loss, check the sets: same load with fewer reps on a fixed rep target is not a decrease (mistake made 10-29).
 
 ⭐ **Running adopted, his own way (Darren, 2026-12-04):** Wed + Fri mornings he now RUNS instead of walking,
-**not every time, only when he feels okay**. Continuous tempo/threshold runs, not the 4×4 proposed 11-22: Wed 12-02
+**not every time, only when he feels okay**. ⭐ **He uses the treadmill's built-in HIIT program (Darren, 12-04): it changes speed AND incline every 2 min** —
+so it is long-interval HIIT (fits Wen 2019's ≥ 2-min intervals), not a continuous tempo run, and **overall avg pace is
+NOT comparable between sessions** (incline varies); compare HR only within the same program and level. 4×4 not needed.
+Sessions so far: Wed 12-02
 28 min @ 7:57/km avg HR 149 / max 172; Fri 12-04 27 min @ 7:54/km avg 156 / max 185 (on 3.67 h sleep). HR 170–180+ is
 expected from these (he said so). Leg press rose the same week (e1RM 280 → 308), so no interference seen. Rules from
-the W49 mid-week review (12-04): run when he feels okay (no Garmin-sleep gate, [[garmin-sleep-unreliable]]); in-run brake
-at ~7:55/km: avg HR heading past ~155 or HR > 180 → slow down or walk the rest; hold 25–30 min for 2–3 weeks, any single run
+the W49 mid-week review (12-04): run when he feels okay (no Garmin-sleep gate, [[garmin-sleep-unreliable]]); in-run brake:
+HR > 180 in a hard 2-min block → next block one program level lower, or walk it; hold 25–30 min for 2–3 weeks, any single run
 ≤ +10 % over the 30-day longest (Brandt Frandsen 2025); hard part mostly 165–175, past 180 → ease off; never on Tue leg
-day. 4×4 and the Cooper test stay optional, not pushed. Compare run HR only at the same pace AND similar prior-night sleep.
+day. Cooper test optional, not pushed.
 Evidence: [[evidence-running-vo2max-concurrent]].
 
 **Training history (told 2026-10-12):** lifting 3–4 years but on/off: blocks of 3–4 months at 6 days/wk, then 1–2
