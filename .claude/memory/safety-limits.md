@@ -17,7 +17,7 @@ Agreed with Darren 2026-10-09; **tightened 2026-10-25** after the inflammation /
 | Protein floor | 1.6 g/kg bodyweight **and ≥2.3 g/kg FFM (~156 g)**; he eats ~167 g |
 | Fat floor | **0.7 g/kg bodyweight** (was 0.6; raised 2026-10-25 for gallstone protection, testosterone, olive-oil anti-inflammatory evidence). Olive oil 4 → 13 g from 2026-11-09 |
 | Diet break | Recommend after 10–12 weeks of continuous deficit. ⛔ **Overridden for this cut (Darren, 2026-10-29): cut to 12-13 no matter what; don't raise a break before then** ([[cutting-goal-2026]]) |
-| Sleep target | **≥7 h weekly average** (2026-10-25: top immune lever; <6 h = 4.2× cold risk). <6 h stays the red flag |
+| Sleep target | **≥7 h weekly average** (2026-10-25: top immune lever; <6 h = 4.2× cold risk). <6 h stays the red flag. ⚠️ Garmin hours under-read his sleep (alarm, late meals): not usable for this flag on their own, see [[garmin-sleep-unreliable]] (12-04) |
 | Red flags | RHR up 5+ bpm for a week, HRV out of balance most days, sleep falling apart → "slow down / stop", and if it persists, "see a doctor" |
 
 **Why:** he is 36 with Hep B ([[health-conditions]]) and said not to "break my metabolism and health

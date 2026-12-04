@@ -102,14 +102,22 @@ reaches 12 clean reps.
 - Lying DB triceps extension (**dropped from W45**, replaced by Sunday cable kickback; history only): 15 kg back-off sets recovering (10-18 10/7 → 10-25 9/9 → 11-01 12/10); hold 15 kg until all sets reach 12. The digest's "−25 % vs best 30" is an e1RM artefact of the 20 kg × 15 first set, not a loss. Weighted crunch "−28.7 %" likewise (same 20 kg, 20–40-rep sets): ignore e1RM on high-rep accessories.
   Accessory only.
 - Cable kickback: 15 kg from 10-22; 15 × 15 on all three sets 10-29 → 17.5 kg next shoulder day.
-- DB shoulder press 10-29: 35 × 12/12/11 (10-22: 12/11/10). Still hold 35 kg (shoulder rule above).
+- DB shoulder press 10-29: 35 × 12/12/11 (10-22: 12/11/10). Since then he moved to 40 kg (W47, 40 × 12) and 45 kg
+  (12-03, ohp_jump flag +12 %). Decision 12-04: hold 45 kg until all 3 sets reach 12; any "funny" right shoulder →
+  back to 40 kg or neutral-grip / landmine press.
 - Seated row (ROW): 30 kg × 12/12/12 (10-21, 10-28) and × 15/15/15 (10-24), so no drop; 3 × 15 reached again 10-31 → next load step up at the next back day.
   ⚠️ The digest's W43 "best 45" came from the 15-rep sets; a 12-rep session at the same load reads as −6.7 %. Before calling
   any e1RM "drop" a loss, check the sets: same load with fewer reps on a fixed rep target is not a decrease (mistake made 10-29).
 
-⏳ **Proposed 2026-11-22, his call (not adopted):** running intervals (Norwegian 4×4) on Wed + Fri replacing the walk,
-lifting unchanged; ramp 4×2.5 min → 4×4 by 12-16 (+10 % running time per session); Cooper 12-min test 12-18 and 01-15.
-Evidence: [[evidence-running-vo2max-concurrent]]. If adopted, move Mon/Wed/Fri rule above.
+⭐ **Running adopted, his own way (Darren, 2026-12-04):** Wed + Fri mornings he now RUNS instead of walking,
+**not every time, only when he feels okay**. Continuous tempo/threshold runs, not the 4×4 proposed 11-22: Wed 12-02
+28 min @ 7:57/km avg HR 149 / max 172; Fri 12-04 27 min @ 7:54/km avg 156 / max 185 (on 3.67 h sleep). HR 170–180+ is
+expected from these (he said so). Leg press rose the same week (e1RM 280 → 308), so no interference seen. Rules from
+the W49 mid-week review (12-04): run when he feels okay (no Garmin-sleep gate, [[garmin-sleep-unreliable]]); in-run brake
+at ~7:55/km: avg HR heading past ~155 or HR > 180 → slow down or walk the rest; hold 25–30 min for 2–3 weeks, any single run
+≤ +10 % over the 30-day longest (Brandt Frandsen 2025); hard part mostly 165–175, past 180 → ease off; never on Tue leg
+day. 4×4 and the Cooper test stay optional, not pushed. Compare run HR only at the same pace AND similar prior-night sleep.
+Evidence: [[evidence-running-vo2max-concurrent]].
 
 **Training history (told 2026-10-12):** lifting 3–4 years but on/off: blocks of 3–4 months at 6 days/wk, then 1–2
 months off or only 1–2 days/wk. The 2026-07 cut is his first long consistent block. Treat him as **late novice /

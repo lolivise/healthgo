@@ -1,6 +1,6 @@
 ---
 name: review-preferences
-description: How reviews must run — never ask for InBody (use the latest scan if he sent one), ask eating-out since last review, 繁中 report with verdict on top, training tweaks only, no waist/photos
+description: How reviews must run — never ask for InBody (use the latest scan if he sent one), DON'T ask about eating out (daily, uncounted, since 12-04), 繁中 report with verdict on top, training tweaks only, no waist/photos
 metadata:
   type: feedback
 ---
@@ -9,8 +9,10 @@ Decided with Darren 2026-10-09:
 
 - **InBody: back since 2026-11-30, but never ask for it.** If he sent a scan since the last review, use it
   ([[data-sources]]); otherwise don't mention it.
-- **Eating out:** about once every 1–2 weeks (team lunch, friends). **At every review ask "did you eat
-  out since the last review? when, roughly what?" and record the answer**, including "none".
+- ⭐ **Eating out: DON'T ASK any more (Darren, 2026-12-04: "i eat out everyday, so don't need to record it
+  anymore").** He eats out daily and doesn't count it ([[daily-diet-baseline]]); assume that, record nothing, and run
+  intake control from the scale trend only. (Was: ask at every review and record the answer, 2026-10-09 → 12-04.)
+  If he volunteers a meal (`/eat`), record it as usual.
 - **Dropped on purpose:** waist measurements and progress photos ("too much, it will turn me off").
   Do not bring them back.
 - **How he feels** = Garmin **stress** and **Body Battery**, plus sleep/HRV/RHR. Do not ask for

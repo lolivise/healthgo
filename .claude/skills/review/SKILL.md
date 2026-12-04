@@ -89,11 +89,11 @@ counts if it was never recorded. Don't ask about anything the inbox already answ
 
 Then ask in **one message**, and only what's still missing:
 
-**Eating out** is the only question: always ask, covering the days since the last review:
-   *"上次 review（日期）之後有外食嗎？哪天、大概吃了什麼？"* Estimate the kcal per meal yourself.
+**Eating out: don't ask (Darren, 2026-12-04).** He eats out every day and doesn't count it; record nothing
+for it, and judge intake from the scale trend (`review-preferences.md`). Inbox `/eat` entries he volunteers still go
+to `health-ops` to record.
 
-Then hand the values you extracted to the **`health-ops` agent** to record. That includes each eating-out
-meal, or a note saying "no eating out since <date>" if there was none. It also commits. Do not ask about mood, waist, photos or soreness. If the data shows something you can't
+Hand any values you extracted to the **`health-ops` agent** to record; it also commits. Do not ask about mood, waist, photos or soreness. If the data shows something you can't
 read without him (e.g. no workouts for 6 days), one short question is fine.
 
 ## 4. Decide: Opus, in the main thread. Never delegated to Sonnet
