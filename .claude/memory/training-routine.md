@@ -109,8 +109,11 @@ reaches 12 clean reps.
   ⚠️ The digest's W43 "best 45" came from the 15-rep sets; a 12-rep session at the same load reads as −6.7 %. Before calling
   any e1RM "drop" a loss, check the sets: same load with fewer reps on a fixed rep target is not a decrease (mistake made 10-29).
 
-⭐ **Running adopted, his own way (Darren, 2026-12-04):** Wed + Fri mornings he now RUNS instead of walking,
-**not every time, only when he feels okay**. ⭐ **He uses the treadmill's built-in HIIT program (Darren, 12-04): it changes speed AND incline every 2 min** —
+⭐ **Running adopted, his own way (Darren, 2026-12-04):** HIIT runs **ONLY on the no-lifting days: Mon, Wed or
+Fri mornings** (Darren, 12-04: "not on any day"), instead of the walk, **not every time, only when he feels okay**.
+Lifting days (Tue/Thu/Sat/Sun) keep a walk; a short speed-up inside a walk (e.g. Thu 11-26, Garmin "run" 11.8 min in 6
+bits) is NOT a run — don't count it as one. 12-02 was his first real HIIT run in > 30 days (last real runs 10-09 3.3 km,
+10-17 8.35 km). ⭐ **He uses the treadmill's built-in HIIT program (Darren, 12-04): it changes speed AND incline every 2 min** —
 so it is long-interval HIIT (fits Wen 2019's ≥ 2-min intervals), not a continuous tempo run, and **overall avg pace is
 NOT comparable between sessions** (incline varies); compare HR only within the same program and level. 4×4 not needed.
 Sessions so far: Wed 12-02
@@ -119,8 +122,8 @@ expected from these (he said so). Leg press rose the same week (e1RM 280 → 308
 the W49 mid-week review (12-04): run when he feels okay (no Garmin-sleep gate, [[garmin-sleep-unreliable]]); in-run brake:
 HR > 180 in a hard 2-min block → next block one program level lower, or walk it (180 ≈ 96–98 % HRmax = past the 90–95 % band Helgerud
 2007 tested; not a proven danger line — no verified evidence either way, told him so 12-04); no fixed 30-min cap (the
-"hold 2–3 weeks" was my caution, withdrawn 12-04): any single run ≤ +10 % over the 30-day longest (Brandt Frandsen 2025); hard part mostly 165–175, past 180 → ease off; never on Tue leg
-day. Cooper test optional, not pushed.
+"hold 2–3 weeks" was my caution, withdrawn 12-04): any single run ≤ +10 % over the 30-day longest (Brandt Frandsen 2025); hard part mostly 165–175, past 180 → ease off; only Mon/Wed/Fri
+(separate days from lifting = Petré 2021's smaller cost). Cooper test optional, not pushed.
 Evidence: [[evidence-running-vo2max-concurrent]].
 
 **Training history (told 2026-10-12):** lifting 3–4 years but on/off: blocks of 3–4 months at 6 days/wk, then 1–2
