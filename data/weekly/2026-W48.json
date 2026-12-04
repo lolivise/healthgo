@@ -1,5 +1,5 @@
 {
-  "all_day_metrics_through": "2026-11-26",
+  "all_day_metrics_through": "2026-11-29",
   "bloodwork": {
     "due": null,
     "every_months": 6,
@@ -7,13 +7,13 @@
     "note": "no bloodwork recorded in healthgo yet; ask for the date of the last test"
   },
   "cut_week": 20,
-  "days_since_review": 12,
+  "days_since_review": 7,
   "days_to_checkpoint": 54,
   "eating_out_recorded": [],
   "flags": [
     {
       "key": "sleep_short",
-      "message": "最近 5 晚有 4 晚睡不到 6 小時。熱量赤字期睡眠不足最容易掉肌肉。"
+      "message": "最近 5 晚有 5 晚睡不到 6 小時。熱量赤字期睡眠不足最容易掉肌肉。"
     }
   ],
   "health_guard": {
@@ -22,46 +22,34 @@
       "weeks": 19
     },
     "energy_availability": {
-      "activity_kcal_per_day": 344,
+      "activity_kcal_per_day": 473,
       "band": "green",
-      "ea_kcal": 2303,
-      "ea_per_kg_ffm": 33.8,
+      "ea_kcal": 2174,
+      "ea_per_kg_ffm": 31.9,
       "intake_kcal": 2647
     },
     "rate": {
       "band": "green",
       "cap": 0.7,
-      "trend14_pct_per_week": -0.66
+      "trend14_pct_per_week": -0.39
     },
     "sleep": {
-      "avg_h": 5.1,
+      "avg_h": 5.0,
       "band": "red",
-      "nights_under_6h": 4
+      "nights_under_6h": 6
     },
     "strength": [
       {
         "band": "red",
         "down_weeks_running": 0,
         "exercise": "INDOOR_ROW",
-        "vs_best_pct": -7.0
-      },
-      {
-        "band": "red",
-        "down_weeks_running": 1,
-        "exercise": "CHEST_FLY",
-        "vs_best_pct": -6.7
+        "vs_best_pct": -5.0
       },
       {
         "band": "red",
         "down_weeks_running": 0,
         "exercise": "WEIGHTED_CRUNCH",
         "vs_best_pct": -28.7
-      },
-      {
-        "band": "red",
-        "down_weeks_running": 0,
-        "exercise": "DUMBBELL_LYING_TRICEPS_EXTENSION",
-        "vs_best_pct": -6.7
       },
       {
         "band": "red",
@@ -76,9 +64,28 @@
     "BALANCED",
     "BALANCED",
     "BALANCED",
+    "BALANCED",
+    "BALANCED",
     "BALANCED"
   ],
   "in_trip": false,
+  "inbody_latest": {
+    "body_fat_pct": 24.5,
+    "date": "2026-11-29",
+    "fat_mass_kg": 22.1,
+    "skeletal_muscle_kg": null,
+    "visceral_fat_level": null,
+    "weight_kg": 90.3
+  },
+  "inbody_missing_this_week": false,
+  "inbody_previous": {
+    "body_fat_pct": 25.5,
+    "date": "2026-09-27",
+    "fat_mass_kg": null,
+    "skeletal_muscle_kg": null,
+    "visceral_fat_level": null,
+    "weight_kg": 91.4
+  },
   "last_5_weeks": [
     {
       "avg_kg": 88.85,
@@ -132,86 +139,86 @@
       "weigh_ins": 4
     },
     {
-      "avg_kg": 89.3,
-      "avg_stress": 34.2,
-      "change_kg": 0.15,
-      "ea_kcal": 2303,
+      "avg_kg": 89.1,
+      "avg_stress": 38.1,
+      "change_kg": -0.05,
+      "ea_kcal": 2174,
       "eat_out_kcal": null,
-      "hrv_last_night": 47.6,
-      "rhr": 48.0,
-      "sleep_h": 5.1,
-      "steps": 7996.5,
+      "hrv_last_night": 46.6,
+      "rhr": 48.7,
+      "sleep_h": 5.0,
+      "steps": 8790.0,
       "week": "2026-W48",
-      "weigh_ins": 1
+      "weigh_ins": 2
     }
   ],
-  "last_review": "2026-11-15",
-  "maintenance_kcal_estimate": 2433,
+  "last_review": "2026-11-27",
+  "maintenance_kcal_estimate": 2390,
   "maintenance_note": "baseline intake + 28-day weight trend × 6850 kcal/kg; ignores eating-out days and water swings, so treat as ±200 kcal",
-  "partial": true,
+  "partial": false,
   "projections": {
     "dates": [
       {
-        "at_cap_kg": 89.3,
-        "at_trend14_kg": 89.3,
-        "at_trend28_kg": 89.3,
-        "bf_pct_at_trend28": 23.7,
+        "at_cap_kg": 89.1,
+        "at_trend14_kg": 89.1,
+        "at_trend28_kg": 89.1,
+        "bf_pct_at_trend28": 23.6,
         "date": "2026-11-19",
         "label": "maintenance starts"
       },
       {
-        "at_cap_kg": 89.3,
-        "at_trend14_kg": 89.3,
-        "at_trend28_kg": 89.3,
-        "bf_pct_at_trend28": 23.7,
+        "at_cap_kg": 89.1,
+        "at_trend14_kg": 89.1,
+        "at_trend28_kg": 89.1,
+        "bf_pct_at_trend28": 23.6,
         "date": "2026-12-04",
         "label": "Christmas party"
       },
       {
-        "at_cap_kg": 89.3,
-        "at_trend14_kg": 89.3,
-        "at_trend28_kg": 89.3,
-        "bf_pct_at_trend28": 23.7,
+        "at_cap_kg": 89.1,
+        "at_trend14_kg": 89.1,
+        "at_trend28_kg": 89.1,
+        "bf_pct_at_trend28": 23.6,
         "date": "2027-01-22",
         "label": "checkpoint"
       },
       {
-        "at_cap_kg": 89.3,
-        "at_trend14_kg": 89.3,
-        "at_trend28_kg": 89.3,
-        "bf_pct_at_trend28": 23.7,
+        "at_cap_kg": 89.1,
+        "at_trend14_kg": 89.1,
+        "at_trend28_kg": 89.1,
+        "bf_pct_at_trend28": 23.6,
         "date": "2028-01-12",
         "label": "Taiwan trip 2 (approx: 2 weeks before CNY 2028-01-26)"
       }
     ],
-    "est_bf_pct": 23.7,
+    "est_bf_pct": 23.6,
     "goal_weight_kg": [
       80.1,
       83.0
     ],
     "lean_mass_kg_est": 68.1,
-    "weight_kg": 89.3
+    "weight_kg": 89.1
   },
   "range": [
     "2026-11-23",
-    "2026-11-27"
+    "2026-11-29"
   ],
   "recovery": {
     "avg_stress": {
       "baseline_4w": 32.3,
-      "week": 34.2
+      "week": 38.1
     },
     "bb_high": {
       "baseline_4w": 72.5,
-      "week": 59.8
+      "week": 57.4
     },
     "bb_low": {
       "baseline_4w": 11.5,
-      "week": 6.0
+      "week": 5.6
     },
     "hrv_last_night": {
       "baseline_4w": 44.8,
-      "week": 47.6
+      "week": 46.6
     },
     "readiness_score": {
       "baseline_4w": null,
@@ -219,19 +226,19 @@
     },
     "rhr": {
       "baseline_4w": 47.9,
-      "week": 48.0
+      "week": 48.7
     },
     "sleep_h": {
       "baseline_4w": 6.3,
-      "week": 5.1
+      "week": 5.0
     },
     "sleep_score": {
       "baseline_4w": 72.6,
-      "week": 60.6
+      "week": 59.4
     },
     "steps": {
       "baseline_4w": 10224.2,
-      "week": 7996.5
+      "week": 8790.0
     }
   },
   "strength": [
@@ -246,12 +253,39 @@
     },
     {
       "e1rm_change_pct": 0.0,
+      "e1rm_prior_4w": 84.0,
+      "e1rm_week": 84.0,
+      "exercise": "LAT_PULLDOWN",
+      "sets_week": 4,
+      "top_prior_4w": 60.0,
+      "top_week": 60.0
+    },
+    {
+      "e1rm_change_pct": 0.0,
       "e1rm_prior_4w": 77.0,
       "e1rm_week": 77.0,
       "exercise": "WEIGHTED_LEG_EXTENSIONS",
       "sets_week": 3,
       "top_prior_4w": 55.0,
       "top_week": 55.0
+    },
+    {
+      "e1rm_change_pct": 0.0,
+      "e1rm_prior_4w": 70.0,
+      "e1rm_week": 70.0,
+      "exercise": "INCLINE_BARBELL_BENCH_PRESS",
+      "sets_week": 6,
+      "top_prior_4w": 50.0,
+      "top_week": 50.0
+    },
+    {
+      "e1rm_change_pct": 0.0,
+      "e1rm_prior_4w": 70.0,
+      "e1rm_week": 70.0,
+      "exercise": "BARBELL_BENCH_PRESS",
+      "sets_week": 3,
+      "top_prior_4w": 50.0,
+      "top_week": 50.0
     },
     {
       "e1rm_change_pct": 0.0,
@@ -272,22 +306,31 @@
       "top_week": 40.0
     },
     {
-      "e1rm_change_pct": 0.0,
+      "e1rm_change_pct": 8.6,
       "e1rm_prior_4w": 35.0,
-      "e1rm_week": 35.0,
+      "e1rm_week": 38.0,
       "exercise": "DUMBBELL_BICEPS_CURL",
-      "sets_week": 3,
+      "sets_week": 6,
       "top_prior_4w": 25.0,
+      "top_week": 30.0
+    },
+    {
+      "e1rm_change_pct": 66.7,
+      "e1rm_prior_4w": 21.0,
+      "e1rm_week": 35.0,
+      "exercise": "DUMBBELL_LYING_TRICEPS_EXTENSION",
+      "sets_week": 6,
+      "top_prior_4w": 15.0,
       "top_week": 25.0
     },
     {
-      "e1rm_change_pct": 33.3,
-      "e1rm_prior_4w": 21.0,
-      "e1rm_week": 28.0,
-      "exercise": "DUMBBELL_LYING_TRICEPS_EXTENSION",
+      "e1rm_change_pct": 0.0,
+      "e1rm_prior_4w": 14.0,
+      "e1rm_week": 14.0,
+      "exercise": "WEIGHTED_GHD_BACK_EXTENSIONS",
       "sets_week": 3,
-      "top_prior_4w": 15.0,
-      "top_week": 20.0
+      "top_prior_4w": 10.0,
+      "top_week": 10.0
     },
     {
       "e1rm_prior_4w": 168.0,
@@ -317,7 +360,7 @@
       "e1rm_prior_4w": null,
       "e1rm_week": null,
       "exercise": "WEIGHTED_INCLINE_Y_RAISE",
-      "sets_week": 2,
+      "sets_week": 4,
       "top_prior_4w": 8.0,
       "top_week": 8.0
     },
@@ -325,9 +368,41 @@
       "e1rm_prior_4w": null,
       "e1rm_week": null,
       "exercise": "WEIGHTED_CRUNCH",
-      "sets_week": 4,
+      "sets_week": 7,
       "top_prior_4w": 20.0,
       "top_week": 20.0
+    },
+    {
+      "e1rm_prior_4w": 28.0,
+      "e1rm_week": null,
+      "exercise": "SINGLE_ARM_CABLE_CHEST_PRESS",
+      "sets_week": 3,
+      "top_prior_4w": 20.0,
+      "top_week": 20.0
+    },
+    {
+      "e1rm_prior_4w": null,
+      "e1rm_week": null,
+      "exercise": "SEATED_REAR_LATERAL_RAISE",
+      "sets_week": 3,
+      "top_prior_4w": 33.0,
+      "top_week": 40.0
+    },
+    {
+      "e1rm_prior_4w": 49.0,
+      "e1rm_week": null,
+      "exercise": "ROW",
+      "sets_week": 3,
+      "top_prior_4w": 35.0,
+      "top_week": 35.0
+    },
+    {
+      "e1rm_prior_4w": 63.0,
+      "e1rm_week": null,
+      "exercise": "INDOOR_ROW",
+      "sets_week": 3,
+      "top_prior_4w": 45.0,
+      "top_week": 40.0
     },
     {
       "e1rm_prior_4w": 17.5,
@@ -341,9 +416,17 @@
       "e1rm_prior_4w": null,
       "e1rm_week": null,
       "exercise": "DUMBBELL_LATERAL_RAISE",
-      "sets_week": 3,
+      "sets_week": 6,
       "top_prior_4w": 16.0,
       "top_week": 16.0
+    },
+    {
+      "e1rm_prior_4w": 56.0,
+      "e1rm_week": null,
+      "exercise": "CHEST_FLY",
+      "sets_week": 3,
+      "top_prior_4w": 40.0,
+      "top_week": 40.0
     }
   ],
   "strength_since_baseline": [
@@ -415,7 +498,8 @@
         "2026-W44": 77.0,
         "2026-W45": 84.0,
         "2026-W46": 84.0,
-        "2026-W47": 84.0
+        "2026-W47": 84.0,
+        "2026-W48": 84.0
       }
     },
     {
@@ -450,7 +534,8 @@
         "2026-W44": 70.0,
         "2026-W45": 70.0,
         "2026-W46": 70.0,
-        "2026-W47": 70.0
+        "2026-W47": 70.0,
+        "2026-W48": 70.0
       }
     },
     {
@@ -467,7 +552,8 @@
         "2026-W44": 70.0,
         "2026-W45": 68.3,
         "2026-W46": 70.0,
-        "2026-W47": 70.0
+        "2026-W47": 70.0,
+        "2026-W48": 70.0
       }
     },
     {
@@ -475,8 +561,8 @@
       "down_weeks_running": 0,
       "exercise": "INDOOR_ROW",
       "guard": "red",
-      "latest": 60.0,
-      "vs_best_pct": -7.0,
+      "latest": 61.3,
+      "vs_best_pct": -5.0,
       "weekly_best": {
         "2026-W41": 42.0,
         "2026-W42": 50.2,
@@ -484,7 +570,8 @@
         "2026-W44": 60.0,
         "2026-W45": 64.5,
         "2026-W46": 58.7,
-        "2026-W47": 60.0
+        "2026-W47": 60.0,
+        "2026-W48": 61.3
       }
     },
     {
@@ -525,11 +612,11 @@
     },
     {
       "best": 60.0,
-      "down_weeks_running": 1,
+      "down_weeks_running": 0,
       "exercise": "CHEST_FLY",
-      "guard": "red",
-      "latest": 56.0,
-      "vs_best_pct": -6.7,
+      "guard": "green",
+      "latest": 60.0,
+      "vs_best_pct": 0.0,
       "weekly_best": {
         "2026-W41": 46.2,
         "2026-W42": 47.3,
@@ -537,7 +624,24 @@
         "2026-W44": 56.0,
         "2026-W45": 56.0,
         "2026-W46": 60.0,
-        "2026-W47": 56.0
+        "2026-W47": 56.0,
+        "2026-W48": 60.0
+      }
+    },
+    {
+      "best": 60.0,
+      "down_weeks_running": 0,
+      "exercise": "SEATED_REAR_LATERAL_RAISE",
+      "guard": "green",
+      "latest": 60.0,
+      "vs_best_pct": 0.0,
+      "weekly_best": {
+        "2026-W42": 49.5,
+        "2026-W43": 49.5,
+        "2026-W44": 49.5,
+        "2026-W45": 49.5,
+        "2026-W47": 49.5,
+        "2026-W48": 60.0
       }
     },
     {
@@ -559,33 +663,19 @@
       }
     },
     {
-      "best": 51.3,
+      "best": 52.5,
       "down_weeks_running": 0,
       "exercise": "ROW",
       "guard": "green",
-      "latest": 51.3,
+      "latest": 52.5,
       "vs_best_pct": 0.0,
       "weekly_best": {
         "2026-W42": 42.0,
         "2026-W43": 45.0,
         "2026-W44": 45.0,
         "2026-W45": 51.3,
-        "2026-W47": 51.3
-      }
-    },
-    {
-      "best": 49.5,
-      "down_weeks_running": 0,
-      "exercise": "SEATED_REAR_LATERAL_RAISE",
-      "guard": "green",
-      "latest": 49.5,
-      "vs_best_pct": 0.0,
-      "weekly_best": {
-        "2026-W42": 49.5,
-        "2026-W43": 49.5,
-        "2026-W44": 49.5,
-        "2026-W45": 49.5,
-        "2026-W47": 49.5
+        "2026-W47": 51.3,
+        "2026-W48": 52.5
       }
     },
     {
@@ -629,11 +719,11 @@
       }
     },
     {
-      "best": 35.0,
+      "best": 38.0,
       "down_weeks_running": 0,
       "exercise": "DUMBBELL_BICEPS_CURL",
       "guard": "green",
-      "latest": 35.0,
+      "latest": 38.0,
       "vs_best_pct": 0.0,
       "weekly_best": {
         "2026-W41": 20.8,
@@ -643,6 +733,21 @@
         "2026-W45": 22.5,
         "2026-W46": 33.3,
         "2026-W47": 35.0,
+        "2026-W48": 38.0
+      }
+    },
+    {
+      "best": 35.0,
+      "down_weeks_running": 0,
+      "exercise": "DUMBBELL_LYING_TRICEPS_EXTENSION",
+      "guard": "green",
+      "latest": 35.0,
+      "vs_best_pct": 0.0,
+      "weekly_best": {
+        "2026-W41": 30.0,
+        "2026-W42": 30.0,
+        "2026-W43": 22.5,
+        "2026-W44": 22.5,
         "2026-W48": 35.0
       }
     },
@@ -671,22 +776,8 @@
         "2026-W44": 30.0,
         "2026-W45": 30.0,
         "2026-W46": 30.0,
-        "2026-W47": 30.0
-      }
-    },
-    {
-      "best": 30.0,
-      "down_weeks_running": 0,
-      "exercise": "DUMBBELL_LYING_TRICEPS_EXTENSION",
-      "guard": "red",
-      "latest": 28.0,
-      "vs_best_pct": -6.7,
-      "weekly_best": {
-        "2026-W41": 30.0,
-        "2026-W42": 30.0,
-        "2026-W43": 22.5,
-        "2026-W44": 22.5,
-        "2026-W48": 28.0
+        "2026-W47": 30.0,
+        "2026-W48": 30.0
       }
     },
     {
@@ -747,7 +838,8 @@
         "2026-W43": 14.0,
         "2026-W44": 14.0,
         "2026-W45": 14.0,
-        "2026-W47": 14.0
+        "2026-W47": 14.0,
+        "2026-W48": 14.0
       }
     },
     {
@@ -791,19 +883,29 @@
       "date": "2026-11-26",
       "duration_min": 44.6,
       "name": "Shoulder Day"
+    },
+    {
+      "date": "2026-11-28",
+      "duration_min": 62.6,
+      "name": "Second Back Day"
+    },
+    {
+      "date": "2026-11-29",
+      "duration_min": 78.8,
+      "name": "Chest Day"
     }
   ],
   "training": [
     {
-      "avg_hr": 135.0,
-      "minutes": 121.0,
-      "sessions": 3,
+      "avg_hr": 137.0,
+      "minutes": 216.0,
+      "sessions": 5,
       "type": "treadmill_running"
     },
     {
-      "avg_hr": 117.0,
-      "minutes": 95.0,
-      "sessions": 2,
+      "avg_hr": 112.0,
+      "minutes": 236.0,
+      "sessions": 4,
       "type": "strength_training"
     }
   ],
@@ -829,25 +931,25 @@
       }
     },
     "cardio_min_per_week": {
-      "treadmill_running": 275
+      "treadmill_running": 266
     },
-    "logged_sets_per_week": 85,
+    "logged_sets_per_week": 86,
     "strength_sessions_per_week": 4.5,
     "window": [
-      "2026-10-31",
-      "2026-11-27"
+      "2026-11-02",
+      "2026-11-29"
     ]
   },
   "week": "2026-W48",
   "weight": {
     "avg_prev_week_kg": 89.15,
-    "avg_week_kg": 89.3,
-    "change_kg": 0.15,
-    "change_pct": 0.17,
-    "total_lost_since_cut_kg": 12.7,
-    "trend_14d_pct_per_week": -0.66,
-    "trend_28d_pct_per_week": 0.08,
+    "avg_week_kg": 89.1,
+    "change_kg": -0.05,
+    "change_pct": -0.06,
+    "total_lost_since_cut_kg": 12.9,
+    "trend_14d_pct_per_week": -0.39,
+    "trend_28d_pct_per_week": 0.14,
     "weigh_ins_prev_week": 4,
-    "weigh_ins_week": 1
+    "weigh_ins_week": 2
   }
 }
