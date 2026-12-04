@@ -7,8 +7,10 @@ metadata:
 
 ⭐⭐⭐ **CURRENT STAGE GOAL = RECOMPOSITION (Darren, 2026-12-04).** Not cutting, but he still cares about burning fat:
 "I am not aiming for cutting, but I still wish I can change my body composition." His two goals for this stage:
-1. **Improve strength** (his reason: "so I can burn more calories"; told 12-04 that muscle itself adds only ~13 kcal/kg/day,
-   the burn comes from the work, see [[evidence-muscle-and-metabolism]]).
+1. **Improve strength** (his reason, clarified 12-04: stronger → lift heavier → more work → more kcal **in the same
+   session**; NOT "muscle burns kcal at rest" — I misread it first). Direction fits "the kcal come from doing the work"
+   ([[evidence-muscle-and-metabolism]]); the size per kg of extra load has no verified study on file, and Garmin's
+   lifting kcal come from heart rate, not load, so it can't show it (leg day 11-24 @ 200 kg 362 kcal vs 12-01 @ 220 kg 369).
 2. **Keep the weight, lose some fat, keep or grow muscle.**
 Never write "fat loss isn't the goal now" (I did on 12-04 and he corrected it). Judge the stage by: strength trend, weekly
 Tanita scans (3+ scan trend, [[data-sources]]) and a flat-to-slightly-falling 7-day weight (±0.25 kg/wk). Evidence:
