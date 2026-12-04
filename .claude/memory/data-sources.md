@@ -1,6 +1,6 @@
 ---
 name: data-sources
-description: What data exists for Darren — Garmin + daily weigh-ins + his fixed diet + Telegram (eating out, notes, /feel, voice, meal/blood/InBody photos). InBody is BACK at his gym (2026-11-30, after a gap from 2026-10-10); record scans when he sends them, never nag for one
+description: What data exists for Darren — Garmin + daily weigh-ins + his fixed diet + Telegram (eating out, notes, /feel, voice, meal/blood/InBody photos). InBody is BACK at his gym (2026-11-30, after a gap from 2026-10-10); record scans when he sends them, never nag for one; from 12-04 he plans weekly Sunday scans when he can (judge 3+ scan trend)
 metadata:
   type: project
 ---
@@ -14,7 +14,10 @@ What exists:
 - **Diet:** the fixed daily diet ([[daily-diet-baseline]]), so intake is known.
 - **Telegram bot:** `/eat` (eating out, text or meal photo), `/inbody` (scan photo), `/note`, `/feel` (when something is
   wrong), voice notes, `/weight`, `/blood`.
-- **InBody scans**, whenever he does one (no fixed cadence known yet), in `data/manual/inbody.jsonl`.
+- **InBody (Tanita) scans**, in `data/manual/inbody.jsonl`. ⭐ **Cadence from 2026-12-04: Sundays, weekly "when I can"
+  (Darren)**, for the recomposition stage ([[cutting-goal-2026]]). Still never ask or nag for one; a missed Sunday is
+  fine. With weekly scans, judge the 3+ scan trend, never one scan-to-scan step (< ~1–1.5 BF points or < ~1 kg = noise,
+  [[evidence-asian-hepb]]). Same conditions help: morning, fasted, after the toilet, before training (Sunday is chest day).
 - **Bloodwork** twice a year.
 
 **The gym machine is a Tanita MC-780MA, not an InBody** (found 2026-12-02 from his display photos). He calls it

@@ -5,6 +5,17 @@ metadata:
   type: project
 ---
 
+⭐⭐⭐ **CURRENT STAGE GOAL = RECOMPOSITION (Darren, 2026-12-04).** Not cutting, but he still cares about burning fat:
+"I am not aiming for cutting, but I still wish I can change my body composition." His two goals for this stage:
+1. **Improve strength** (his reason: "so I can burn more calories"; told 12-04 that muscle itself adds only ~13 kcal/kg/day,
+   the burn comes from the work, see [[evidence-muscle-and-metabolism]]).
+2. **Keep the weight, lose some fat, keep or grow muscle.**
+Never write "fat loss isn't the goal now" (I did on 12-04 and he corrected it). Judge the stage by: strength trend, weekly
+Tanita scans (3+ scan trend, [[data-sources]]) and a flat-to-slightly-falling 7-day weight (±0.25 kg/wk). Evidence:
+Vargas-Molina 2026 (maintenance or ~−250 kcal + 2.5 g/kg protein, trained, BMI ~26 → fat down, FFM kept/up) and
+Murphy & Koehler 2022 (deficit > ~500 kcal blocks lean gain), in [[evidence-body-fat-and-muscle-growth]]. Protein is the
+lever he controls while eating out daily.
+
 ⭐⭐ **CUT ENDED 2026-11-19 — Darren's own decision, not a proposal (he said: "今天開始我要停止減脂，因為我覺得我掉髮的情況有點多… my
 hair has become thinner").** This overrides the "cut to 12-13 no matter what" rule below: that rule stopped *me* proposing an
 early end; he chose it himself. Maintenance now runs **2026-11-19 → 2027-01-22** (~9 weeks incl. Christmas), then the trip.

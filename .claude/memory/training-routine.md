@@ -118,7 +118,9 @@ so it is long-interval HIIT (fits Wen 2019's ≥ 2-min intervals), not a continu
 NOT comparable between sessions** (incline varies); compare HR only within the same program and level. 4×4 not needed.
 Sessions so far: Wed 12-02
 28 min @ 7:57/km avg HR 149 / max 172; Fri 12-04 27 min @ 7:54/km avg 156 / max 185 (on 3.67 h sleep). HR 170–180+ is
-expected from these (he said so). Leg press rose the same week (e1RM 280 → 308), so no interference seen. Rules from
+expected from these (he said so). ⚠️ Leg press rose on Tue 12-01 (e1RM 280 → 308), but that was BEFORE the first HIIT (12-02), so it says nothing
+about interference (Darren corrected me 12-04). First leg day after HIIT = Tue 12-08: watch leg press from there
+(2 leg days down in a row → HIIT 1×/wk first, per the 11-22 rule). Rules from
 the W49 mid-week review (12-04): run when he feels okay (no Garmin-sleep gate, [[garmin-sleep-unreliable]]); in-run brake:
 HR > 180 in a hard 2-min block → next block one program level lower, or walk it (180 ≈ 96–98 % HRmax = past the 90–95 % band Helgerud
 2007 tested; not a proven danger line — no verified evidence either way, told him so 12-04); no fixed 30-min cap (the
