@@ -32,6 +32,11 @@ same machine** (Darren confirmed 2026-12-02), so the scans compare directly.
 |---|---|---|---|---|---|---|
 | 2026-09-27 | Tanita MC-780MA (text only) | 91.4 kg | 25.5 | 23.3 kg (calc) | 68.1 kg (calc) | — |
 | 2026-11-29 | Tanita MC-780MA (photo) | 90.3 kg | 24.5 | 22.1 kg | 68.2 kg | 64.8 kg; trunk 34.0, arms 3.8/3.8, legs 11.5/11.6 |
+| 2026-12-06 | Tanita MC-780MA (photo, ~07:20, morning) | 89.1 kg | 24.8 | 22.1 kg | 67.0 kg (calc) | 63.7 kg; trunk 34.0, arms 3.8/3.8, legs 11.0/11.1 (L/R inferred, photo rotated) |
+
+W49 read (12-06): fat mass flat, Tanita muscle −1.1 kg incl. legs −0.5 each while leg press e1RM rose +10 % the same
+week → read as hydration/conditions (11-29 was 1.4 kg above the scale, not fasted), not muscle loss. Lean estimate stays
+68 kg until a 3-scan trend under the same morning conditions says otherwise.
 
 11-29 segmental fat %: trunk 28.9, arm L 23.2 / R 27.4 (R read blurry), legs 17.8 / 18.0. His text said 90.6 kg; the
 photo reads 90.3, and the photo is what is recorded. The scan weight is ~1.4 kg above his Garmin morning scale (88.9 kg

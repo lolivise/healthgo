@@ -96,7 +96,8 @@ reaches 12 clean reps.
 - DB shoulder press (OVERHEAD_DUMBBELL_PRESS): **hold 35 kg for 8–12 reps, no further increase** (right shoulder);
   swap to neutral-grip DB or landmine press on any pain.
 - Lat pulldown: stepped up to 60 kg on 11-04 (W45 midweek review; e1RM 80). Hold 60 until all three sets reach 12.
-- Indoor row: 40 kg is the baseline.
+- Indoor row: dropped 45 → 40 kg on 11-14 (real drop, W45 best e1RM 64.5 at 45 × 13); at 40 kg reps rose to 15/15/15
+  (12-05). Decision W49 review (12-06): **back to 45 kg from Sat 12-12**; the digest's "−7 % red" is that 11-14 load step.
 - Flat barbell bench: stay at 50 kg until all three sets reach 12, then 55. Incline bench stays at 50.
 - Chest fly: hold 40 kg; back to 33 on any front-shoulder discomfort.
 - Lying DB triceps extension (**dropped from W45**, replaced by Sunday cable kickback; history only): 15 kg back-off sets recovering (10-18 10/7 → 10-25 9/9 → 11-01 12/10); hold 15 kg until all sets reach 12. The digest's "−25 % vs best 30" is an e1RM artefact of the 20 kg × 15 first set, not a loss. Weighted crunch "−28.7 %" likewise (same 20 kg, 20–40-rep sets): ignore e1RM on high-rep accessories.
