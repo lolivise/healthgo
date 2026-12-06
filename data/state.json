@@ -5,23 +5,23 @@
     "menu_unmapped:中國麻醬": "2026-12-04",
     "menu_unmapped:芋圓(EMMA)": "2026-11-01"
   },
-  "complete_through": "2026-12-03",
-  "inbox_last_id": 26,
+  "complete_through": "2026-12-05",
+  "inbox_last_id": 28,
   "last_login_attempt_at": "2026-10-09T11:22:07+08:00",
   "last_login_result": "ok",
   "last_pull": {
-    "at": "2026-12-04T11:25:54+08:00",
+    "at": "2026-12-06T20:15:58+08:00",
     "garmin": "ok",
     "garmin_window": [
       "2026-12-01",
-      "2026-12-04"
+      "2026-12-06"
     ],
-    "inbox_last_id": 26
+    "inbox_last_id": 28
   },
-  "last_sync_at": "2026-12-04T11:26:39+08:00",
+  "last_sync_at": "2026-12-06T20:17:21+08:00",
   "last_sync_window": [
     "2026-12-01",
-    "2026-12-04"
+    "2026-12-06"
   ],
   "menu_hash": {
     "cargill-cafe": "4a385f35d86325e5706c48ed681eb18f5c93f56642f6f8f838f08ba988de9aef"

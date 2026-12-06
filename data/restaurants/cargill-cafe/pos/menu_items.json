@@ -501,7 +501,7 @@
     "order": 7,
     "photo_url": null,
     "remaining_count": null,
-    "status": "ACTIVE"
+    "status": "SOLD_OUT"
   },
   {
     "category_id": "e53961d3-dc90-4c05-bfa9-dfe9a58f3c22",
@@ -752,7 +752,7 @@
     "name_zh": "滷百頁豆腐",
     "order": 6,
     "photo_url": "https://d1abw1a1nxk9nx.cloudfront.net/menu-items/9557401e-6891-4115-97aa-61e6fb54f655/ac604fdc-6a80-42a8-9a18-52dce485c0f9-1778924137763.png",
-    "remaining_count": null,
+    "remaining_count": 1,
     "status": "ACTIVE"
   },
   {
@@ -837,7 +837,7 @@
     "order": 4,
     "photo_url": null,
     "remaining_count": null,
-    "status": "ACTIVE"
+    "status": "SOLD_OUT"
   },
   {
     "category_id": "e53961d3-dc90-4c05-bfa9-dfe9a58f3c22",

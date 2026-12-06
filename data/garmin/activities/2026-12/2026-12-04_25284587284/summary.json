@@ -64,7 +64,7 @@
   "maxRunningCadenceInStepsPerMinute": 202.0,
   "maxSpeed": 3.5829999446868896,
   "minActivityLapDuration": 1815.39794921875,
-  "moderateIntensityMinutes": 1,
+  "moderateIntensityMinutes": 2,
   "movingDuration": 1752.0,
   "ownerDisplayName": "49de0d23-a7c3-4853-9194-a0e6b27990d3",
   "ownerFullName": "Darren",
@@ -177,6 +177,6 @@
     "ROLE_GCM_USER",
     "ROLE_GCW_USER"
   ],
-  "vigorousIntensityMinutes": 21,
+  "vigorousIntensityMinutes": 26,
   "waterEstimated": 372.0
 }
