@@ -10,7 +10,7 @@ His gym's treadmills are Technogym (Skillrun seen 2026-12-06).
 - **Purpose (Darren, 2026-12-06):** full session details, especially the HIIT sessions — per-interval speed,
   incline, duration, distance — so treadmill work is judged on what the machine did, not the watch's wrist estimate.
 - **Source (decided 2026-12-06, final):** he **ditches the Technogym app** and photographs the **treadmill's own
-  screen** after the session, sent like other `/log` photos. ⛔ No Technogym → Garmin/Strava link (he doesn't want
+  screen** after the session, sent with the dedicated `/treadmill` bot command (he explicitly does not want it under `/log`). ⛔ No Technogym → Garmin/Strava link (he doesn't want
   his data transferred to other services). ⛔ Direct Mywellness pull abandoned: the mywellness web page he logged
   into showed only his name + a home button (blank), so there was nothing to read.
 - App screenshots were tested 12-06: readable (totals + avg/max + stepped speed/grade charts, ≈ ±1 min, ±0.2 km/h
