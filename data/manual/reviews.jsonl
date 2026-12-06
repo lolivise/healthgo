@@ -15,3 +15,4 @@
 {"date": "2026-11-27", "kind": "midweek", "recorded_at": "2026-11-27T11:38:17+08:00", "report": "reports/2026-W48-midweek-11-27.md", "through": "2026-11-27", "verdict": "maintenance; sleep first", "week": "2026-W48"}
 {"date": "2026-12-04", "kind": "full", "recorded_at": "2026-12-04T10:34:16+08:00", "report": "reports/2026-W48.md", "through": "2026-11-29", "verdict": "維持期照走 ✅ ⚠️ 睡眠紅燈", "week": "2026-W48"}
 {"date": "2026-12-04", "kind": "midweek", "recorded_at": "2026-12-04T10:34:56+08:00", "report": "reports/2026-W49-midweek-12-04.md", "through": "2026-12-04", "verdict": "維持期照走，跑步保留但看睡眠 ⚠️ 睡眠紅燈＋靜息心率上升", "week": "2026-W49"}
+{"date": "2026-12-06", "kind": "full", "recorded_at": "2026-12-06T20:22:10+08:00", "report": "reports/2026-W49.md", "through": "2026-12-06", "verdict": "維持期照走，飲食不變 ✅", "week": "2026-W49"}
