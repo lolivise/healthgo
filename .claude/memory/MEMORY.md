@@ -7,6 +7,7 @@
 - [Review preferences](review-preferences.md) — never ask for InBody (use it if sent), never ask about eating out (daily, uncounted, 12-04); Sunday ≥18:00 = full week; else mid-week through today (steps/stress only from 18:00); missed Sunday caught up first; 繁中 verdict-first; no waist/photos; every report sent to Telegram
 - [Trip Taiwan 2027](trip-taiwan-2027.md) — 2027-01-23→02-25 family road trip, will overeat; plan before/during/after; alerts off
 - [Garmin data access](garmin-data-access.md) — garminconnect 0.3.17, 1Password HealthGo/secrets, ≤1 login/24h, no readiness/VO2 on his watch, grams
+- [Technogym data](technogym-data.md) — 12-06: treadmill sessions pulled direct from his Mywellness account (no third-party sync, his privacy call) for full HIIT interval detail; build pending his creds + endpoint capture
 - [Git policy](git-policy.md) — commit & push straight to main without asking; never force-push
 - [Model split](model-split.md) — Garmin pulls + digest on Haiku, meal photos Haiku; Sonnet executes/writes; Opus main thread analyses and decides (standing rule)
 - [Training routine](training-routine.md) — weekday sessions ≤50 min (work after); rules + current load decisions only (numbers come from prepare-week since 10-26); 5-day split (Wed back kept, Wed walk optional; bulk: + Fri legs, no Wed/Fri walk) + treadmill, no squat/deadlift; from W41 every load is real, a drop = real loss (never "刻意放輕"); excluded sessions in plan.json
