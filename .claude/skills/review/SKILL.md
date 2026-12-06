@@ -83,9 +83,9 @@ Login trouble belongs to `/sync`.
 `/blood`, photos). `pull` already fetched new entries, so wait for the step 2 agent, then run
 `uv run healthgo inbox --list` (a short table). For each pending entry, read `data/inbox/<stem>.json` (text only). Extract text values
 as in `/log` step 1. **Never open the photos in the main thread**: pass their paths to `health-ops`, which reads them
-with Sonnet (meal photos: spawn it with `model: "haiku"`; InBody and bloodwork photos on Sonnet; InBody follows `/log`'s `--check` rule), records them, and returns the extracted values. The brief also tells it to run
+with Sonnet (meal photos: spawn it with `model: "haiku"`; InBody, bloodwork and `treadmill` photos on Sonnet (a `treadmill` entry = screen photo(s) of a session; the agent reads them, records with `healthgo add treadmill`, then `inbox --done`; chart values are approximate, add segments only when readable); InBody follows `/log`'s `--check` rule), records them, and returns the extracted values. The brief also tells it to run
 `uv run healthgo inbox --done <id> …` for every entry it recorded. An entry dated before the review window still
-counts if it was never recorded. Don't ask about anything the inbox already answers.
+counts if it was never recorded. Don't ask about anything the inbox already answers. At review, show each treadmill session (`SELECT * FROM treadmill`) next to the Garmin activity of the same date: the Garmin watch is the heart-rate source.
 
 Then ask in **one message**, and only what's still missing:
 

@@ -1,6 +1,6 @@
 ---
 name: technogym-data
-description: Technogym treadmill (Skillrun) data — why (full HIIT session details), source = his photo of the treadmill's own screen via /log (no app, no Mywellness pull, no third-party sync); build pending a first sample photo
+description: Technogym treadmill (Skillrun) data — why (full HIIT session details), source = his photo of the treadmill's own screen via the dedicated `/treadmill` bot command (no app, no Mywellness pull, no third-party sync); `/treadmill` built 2026-12-06
 metadata:
   type: project
 ---
@@ -15,8 +15,9 @@ His gym's treadmills are Technogym (Skillrun seen 2026-12-06).
   into showed only his name + a home button (blank), so there was nothing to read.
 - App screenshots were tested 12-06: readable (totals + avg/max + stepped speed/grade charts, ≈ ±1 min, ±0.2 km/h
   read off the chart), but he chose the treadmill screen instead.
+- **Status (2026-12-06):** the `/treadmill` Telegram command exists (Worker kind `treadmill`, `healthgo add treadmill`, `data/manual/treadmill.jsonl`, db table `treadmill`; album photos all land as treadmill, his caption = HIIT protocol). Not folded into `/log`. Waiting for the first real photo.
 - **Not yet known:** what the Skillrun end-of-workout screen shows (totals only, or per-interval/charts). Look at his
-  first photo before designing the `/log` treadmill type (`data/manual/treadmill.jsonl`, date from the photo/message).
+  first photo and adjust the record format (`segments` / `other` are flexible).
 - Heart rate: from the Garmin watch activity (treadmill only has HR if paired); match by date + start time. For HIIT,
   the programmed protocol he states (e.g. 4×4 @ X km/h, recovery Y) + the photo = exact.
 - Reading the photo = Sonnet/Haiku `health-ops` (Opus never opens images), per [[model-split]].

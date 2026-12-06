@@ -15,6 +15,7 @@ export interface Env {
 const LABELS: Record<string, string> = {
   eat: "外食",
   inbody: "InBody",
+  treadmill: "跑步機",
   weight: "體重",
   note: "備註",
   blood: "驗血",
@@ -26,6 +27,7 @@ const LABELS: Record<string, string> = {
 const PROMPTS: Record<string, string> = {
   eat: "🍽 吃了什麼？哪一天、哪一餐、大概內容（也可以傳照片）",
   inbody: "📊 請傳 InBody 結果照片",
+  treadmill: "🏃 請傳跑步機螢幕照片（可以傳多張）。HIIT 的話加一句你的設定，例：4×4 11 km/h，恢復 3 分鐘 5 km/h",
   weight: "⚖️ 體重多少？（例：90.8）",
   blood: "🩸 請傳驗血報告照片或文字",
   note: "📝 要記什麼？",
@@ -39,6 +41,7 @@ const HELP =
   "　例：/eat 雞排飯、/eat 廚房 白飯1 紅燒肉1.5 蛋1、/eat 朋友聚餐，韓式烤肉\n" +
   "/feel 身體狀況回報（點選回答）\n" +
   "/inbody 附上 InBody 結果照片\n" +
+  "/treadmill 跑步機螢幕照片（HIIT 可附設定）\n" +
   "/weight 體重數字\n" +
   "/blood 驗血結果（文字或照片）\n" +
   "/note 其他備註（不加指令也會當備註）\n" +
@@ -50,7 +53,7 @@ const HELP =
   "🎙 也可以傳語音（會自動轉成文字）\n" +
   "也可以從選單點指令，再輸入內容或傳照片。";
 
-const COMMAND = /^\/(eat|feel|inbody|weight|note|blood|ask|help|start|cancel)(?:@\w+)?(?:\s+([\s\S]*))?$/i;
+const COMMAND = /^\/(eat|feel|inbody|treadmill|weight|note|blood|ask|help|start|cancel)(?:@\w+)?(?:\s+([\s\S]*))?$/i;
 
 function safeEqual(a: string, b: string): boolean {
   const enc = new TextEncoder();

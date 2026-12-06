@@ -313,8 +313,12 @@ def cmd_add(args) -> int:
 
     record = json.loads(args.json)
     if args.check:
+        if args.kind == "treadmill":
+            manual.check_treadmill(record)
+            print("treadmill record ok (nothing written)", file=sys.stderr)
+            return 0
         if args.kind != "inbody":
-            sys.exit("--check only applies to inbody")
+            sys.exit("--check only applies to inbody and treadmill")
         bad = inbody_check.failures(manual.check_inbody(record))
         return 2 if bad else 0
     record = manual.add(args.kind, record, force=args.force)
@@ -480,9 +484,9 @@ def main(argv: list[str] | None = None) -> int:
                    ).set_defaults(fn=cmd_daily)
 
     a = sub.add_parser("add", help="append a manual record")
-    a.add_argument("kind", choices=["inbody", "eating_out", "bloodwork", "weight", "review", "note"])
+    a.add_argument("kind", choices=["inbody", "treadmill", "eating_out", "bloodwork", "weight", "review", "note"])
     a.add_argument("json", help="the record as a JSON object")
-    a.add_argument("--check", action="store_true", help="inbody only: validate consistency, write nothing")
+    a.add_argument("--check", action="store_true", help="inbody: validate consistency; treadmill: validate fields; writes nothing")
     a.add_argument("--force", action="store_true", help="inbody only: record even if consistency checks fail")
     a.set_defaults(fn=cmd_add)
 

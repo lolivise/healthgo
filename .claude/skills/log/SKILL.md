@@ -11,7 +11,7 @@ The split follows `CLAUDE.md` → Model split:
 - **Opus (main thread):** turns *text* input into exact values.
 - **`health-ops` (Sonnet):** extracts values from photos, records everything, compares with history, and commits.
   **Meal photos only:** spawn `health-ops` with `model: "haiku"` (Darren, 2026-10-09). The kcal is an estimate anyway.
-  InBody and bloodwork photos stay on Sonnet.
+  InBody, bloodwork and treadmill-screen photos stay on Sonnet.
 - **InBody is back** (gym brought the machine back; restored 2026-11-30, see memory `data-sources.md`). Record a scan
   whenever he sends one; never ask for one.
 - **InBody numbers are validated:** have `health-ops` run `uv run healthgo add inbody --check '<json>'` before recording. If a
@@ -31,6 +31,7 @@ The split follows `CLAUDE.md` → Model split:
 
 | Kind | Values to extract |
 |---|---|
+| Treadmill (`/treadmill` photos of the Technogym Skillrun screen; his caption = HIIT protocol) | Record with `uv run healthgo add treadmill '<json>'` (`--check` to dry-run). Fields: `date` (Perth date of the Telegram message), `start_time` (HH:MM or null), `machine`, `program`, `duration_s`, `distance_km`, `kcal` (machine estimate), `avg_speed_kmh`, `max_speed_kmh`, `avg_grade_pct`, `max_grade_pct`, `avg_hr`, `max_hr` (null unless printed), `segments` (list of `{start_min, end_min, speed_kmh, grade_pct}`, only when readable, else `[]`), `protocol` (caption verbatim or null), `source` `"treadmill-screen"`, `photos` (inbox paths), `other` (anything else shown). Only `date` and `source` are required. Values read off a chart are approximate: record what the screen prints, never guess. Duplicates (same date + start_time + duration_s) are rejected. Then `healthgo inbox --done <id>` for every photo entry |
 | InBody | `date`, `weight_kg`, `body_fat_pct`, `skeletal_muscle_kg`, `fat_mass_kg`, `visceral_fat_level`, plus **everything else** on the printout (body water, protein, minerals, BMR, InBody score, segmental values) under `other` |
 | Eating out | `date`, `meal` (lunch/dinner/…), `description`, `est_kcal`: your estimate for a realistic restaurant portion |
 | Bloodwork | `date`, `results` {name: value with units as printed}, `lab`, `flags` (anything outside the reference range) |

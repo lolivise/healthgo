@@ -36,6 +36,11 @@ CREATE TABLE inbody (
   date TEXT, weight_kg REAL, body_fat_pct REAL, skeletal_muscle_kg REAL, fat_mass_kg REAL,
   visceral_fat_level REAL, raw TEXT
 );
+CREATE TABLE treadmill (
+  date TEXT, start_time TEXT, machine TEXT, program TEXT, duration_s REAL, distance_km REAL, kcal REAL,
+  avg_speed_kmh REAL, max_speed_kmh REAL, avg_grade_pct REAL, max_grade_pct REAL, avg_hr REAL, max_hr REAL,
+  segments TEXT, protocol TEXT, source TEXT, photos TEXT, other TEXT
+);
 CREATE TABLE eating_out (
   date TEXT, meal TEXT, description TEXT, est_kcal REAL,
   protein_g REAL, fat_g REAL, carb_g REAL, source TEXT, kcal_basis TEXT
@@ -174,6 +179,14 @@ def build() -> dict:
         con.execute("INSERT INTO inbody VALUES (?,?,?,?,?,?,?)", (
             r["date"], r.get("weight_kg"), r.get("body_fat_pct"), r.get("skeletal_muscle_kg"),
             r.get("fat_mass_kg"), r.get("visceral_fat_level"), json.dumps(r, ensure_ascii=False)))
+    for r in store.read_jsonl(config.MANUAL / "treadmill.jsonl"):
+        con.execute("INSERT INTO treadmill VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+            r["date"], r.get("start_time"), r.get("machine"), r.get("program"), r.get("duration_s"),
+            r.get("distance_km"), r.get("kcal"), r.get("avg_speed_kmh"), r.get("max_speed_kmh"),
+            r.get("avg_grade_pct"), r.get("max_grade_pct"), r.get("avg_hr"), r.get("max_hr"),
+            json.dumps(r.get("segments") or [], ensure_ascii=False), r.get("protocol"), r.get("source"),
+            json.dumps(r.get("photos") or [], ensure_ascii=False),
+            json.dumps(r.get("other") or {}, ensure_ascii=False)))
     for r in store.read_jsonl(config.MANUAL / "eating_out.jsonl"):
         con.execute("INSERT INTO eating_out VALUES (?,?,?,?,?,?,?,?,?)",
                     (r["date"], r.get("meal"), r.get("description"), r.get("est_kcal"), r.get("protein_g"),

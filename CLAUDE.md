@@ -35,6 +35,7 @@ Darren's standing rule (2026-10-09), for token efficiency:
 |---|---|---|
 | **Pulling Garmin data**: routine sync, re-pull a range, status, build-db | **Haiku** | `health-ops` spawned with `model: "haiku"` (Darren, 2026-10-10) |
 | Execution: recording entries, commits, troubleshooting (login failures, 429s, launchd, library bump) | **Sonnet** | `health-ops` agent |
+| **Reading treadmill-screen photos** (`/treadmill`): values and segments | **Sonnet** | `health-ops` agent, given the file paths; `healthgo add treadmill`. Opus never opens images |
 | **Reading InBody / blood-report images**: extracting the values | **Sonnet** | `health-ops` agent, given the file path. Opus never opens images |
 | **Reading meal photos** (eating-out kcal estimate) | **Haiku** | `health-ops` spawned with `model: "haiku"` |
 | Voice notes | Workers AI Whisper | transcribed in the Worker; the text is handled like any note |
@@ -84,7 +85,7 @@ Between scans, progress toward the 15-18 % goal is estimated from the weight tre
 | `src/healthgo/` | Python CLI (`uv run healthgo …`): `pull`, `sync`, `daily` (old job), `check`, `review-plan`, `prepare-week`, `add`, `status`, `build-db`, `inbox`, `login`, `notify-test`, `send-report`, `install-launchd`, `pubmed`, `ask`, `transcript`, `whatif` |
 | `data/garmin/daily/YYYY/DATE.json` | Raw Garmin responses for one day: summary, sleep, HRV, stress, Body Battery, RHR, weigh-ins, … |
 | `data/garmin/activities/YYYY-MM/DATE_ID/` | `summary.json`, `sets.json` (strength), `activity.fit` |
-| `data/manual/*.jsonl` | Things Garmin never sees: `inbody`, `eating_out`, `bloodwork`, `weight` (seed), `reviews`, `notes` |
+| `data/manual/*.jsonl` | Things Garmin never sees: `inbody`, `treadmill` (Technogym screen photo via `/treadmill`), `eating_out`, `bloodwork`, `weight` (seed), `reviews`, `notes` |
 | `research/claims/` | `/ask` myth-buster records (繁中), one per source, = the Telegram answer; `README.md` index, `sources.md` track record per channel/site |
 | `research/plan-questions/` | `/ask` answers about his own plan (what-if swaps, projections), 繁中, = the Telegram answer; `README.md` index |
 | `data/asks/pulls/` | `/ask` working files (transcripts, PubMed pulls), git-ignored |
@@ -100,7 +101,7 @@ Between scans, progress toward the 15-18 % goal is estimated from the weight tre
 | `.claude/agents/` | Workers (`health-data` on Haiku, `ask-judge`/`plan-judge` on Opus, the rest Sonnet): `health-data`, `health-ops`, `health-writer`, `health-research`, `ask-intake`, `ask-check`, `ask-judge`, `plan-intake`, `plan-judge` (see Model split) |
 | `friends/tom/` | Training notes for Darren's friend Tom (T2 diabetes on GLP-1, hunched posture, beginner): profile and safety, 2-day plan, session log. Not part of the pipeline; Darren's own memory and safety limits don't apply to him |
 
-**Database tables:** `daily`, `weights`, `activities`, `sets` (with `e1rm_kg`), `inbody`, `eating_out`,
+**Database tables:** `daily`, `weights`, `activities`, `sets` (with `e1rm_kg`), `inbody`, `treadmill`, `eating_out`,
 `bloodwork`, `reviews`, `notes`; view `strength_top`.
 
 ## Automation
