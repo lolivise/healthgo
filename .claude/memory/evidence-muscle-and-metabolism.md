@@ -50,3 +50,11 @@ spontaneous activity varies 100–800 kcal/d between people (chamber, n=177, Rav
 tissue rates = n=80 young women, MRI organ mass + calorimetry, regression-fitted. His case: Garmin 09-28→10-24 avg TEE 2,925, BMR 2,243, active 682;
 logged sessions 586/day ≈ 20 % gross (≈ 15 % net of the BMR inside them, ≈ 11 % after ~28 % compensation). No conflict
 with the muscle point: muscle *at rest* is cheap; the kcal come from *doing the work*. No change.
+
+**HIIT afterburn + feeling hot after a run (asked 12-09, verified via Europe PMC abstracts):** EPOC after HIIT is real
+but small: Panissa 2021 (Obes Rev, PMID 32656951, systematic review of 22 studies, indirect calorimetry) ≈32 vs 24 kcal
+(≤3 h) and ≈69 vs 38 kcal (>3 h) for HIIT vs moderate continuous; his 30-min HIIT ≈25–70 kcal (inference) vs ~350 for the
+session. Feeling hot and sweating after it = stored heat clearing slowly: core temp stays ~0.2–0.5 °C up for 30–65 min
+while skin blood flow/sweating drop back early and the sweating threshold is raised (Kenny 2007 review PMID 17622300;
+Kenny 2000 n=6 PMID 11001344, oesophageal temp). No study links the heat to EPOC kcal, and none tests a hot shower
+(hot-water immersion raises core temp ~1 °C, Atencio 2025 PMID 40332494). No change to the plan.
