@@ -16,8 +16,11 @@ His gym's treadmills are Technogym (Skillrun seen 2026-12-06).
 - App screenshots were tested 12-06: readable (totals + avg/max + stepped speed/grade charts, ≈ ±1 min, ±0.2 km/h
   read off the chart), but he chose the treadmill screen instead.
 - **Status (2026-12-06):** the `/treadmill` Telegram command exists (Worker kind `treadmill`, `healthgo add treadmill`, `data/manual/treadmill.jsonl`, db table `treadmill`; album photos all land as treadmill, his caption = HIIT protocol). Not folded into `/log`. Waiting for the first real photo.
-- **Not yet known:** what the Skillrun end-of-workout screen shows (totals only, or per-interval/charts). Look at his
-  first photo and adjust the record format (`segments` / `other` are flexible).
+- **First photos 2026-12-09** (sessions 12-08 walk, 12-09 HIIT): the Skillrun end screen shows totals (time, km, kcal,
+  avg pace/speed) + speed and grade **charts** — no per-interval table, so segments are read off the chart (±1 min,
+  ±0.2 km/h). Screen and watch time/distance matched both days. **12-09 HIIT = the first screen record = HR baseline**
+  (30 min, avg 8.8 km/h, 3 × ~1 min @ 12 km/h at min 16–22, hills 8 km/h @ 2–6 %; avg/max HR 155/173). 12-02/12-04
+  had no photo: their level is unknown, so don't compare HR against them.
 - Heart rate: from the Garmin watch activity (treadmill only has HR if paired); match by date + start time. For HIIT,
   the programmed protocol he states (e.g. 4×4 @ X km/h, recovery Y) + the photo = exact.
 - Reading the photo = Sonnet/Haiku `health-ops` (Opus never opens images), per [[model-split]].
