@@ -40,7 +40,9 @@ shoulder press was proposed (front delt grows from bench: Lanza 2024 JBMT, PMID 
 32077380). **Agreed Thursday (from 11-12):** warm-up **incline Y raise 2 × 15 @ 8 kg** (Darren 11-11: replaces wall
 slide + push-up plus on Thursday; Y raise = lower trap, Kolber 2017; push-up plus has EMG-only evidence) → **DB shoulder press 35 kg
 3 × 8–12** (hold, shoulder rule) → DB lateral raise 14 kg 3 × 12–16 near failure (≤ 90°) → superset DB curl 14 kg
-3 × 10–15 + cable kickback 15 kg 3 × 15 → rope face pull 2 × 15 → **weighted crunch 2 × 20 @ 20 kg last** (Darren,
+3 × 10–15 + ⭐ **DB lying triceps extension** (Garmin `DUMBBELL_LYING_TRICEPS_EXTENSION`; **replaced cable kickback from
+Thu 11-26**, Darren told 12-09; 20 × 12/12/12 → 25 × 10/10/8 on 12-03. The CABLE_KICKBACK health-guard red from W47 on
+is this swap, not a loss: ignore it, track the lying extension) → rope face pull 2 × 15 → **weighted crunch 2 × 20 @ 20 kg last** (Darren,
 11-11: Thursday cable lateral raise removed, crunch kept at the end). Side delt/wk: Thu 3 + Sun 3 + **Sat 2
 single-arm cable lateral (new, weekend; load so failure lands in 12–16, Larsen 2025 Front Physiol 16:1611468: cable
 = DB)** = 8. Proposed, his call: a 4th DB lateral set on Thursday (→ 9/wk; Pelland: most gain ≤ ~12). ⚠️ Thursday lateral raise follows the press, so compare
