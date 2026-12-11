@@ -36,7 +36,7 @@ keeping the entecavir window). Painkiller evidence (Sonnet check, abstracts/labe
   Eren 2002 (PMID 12296586): itching and oedema are listed reactions after SRP (no duration). Ettlin 2006 (PMID 16634956):
   ibuprofen 800 mg before SRP cut pain during treatment 72 %. No evidence on soft diet or on swelling duration.
 - ⭐ **12-10 was the SECOND and LAST half** (first half done earlier, date not given). Deep cleaning is finished; from
-  now on only routine maintenance (he said "general mouthwash"). If another SRP ever comes up: raise pain control with
+  now on only regular normal cleans (scale & polish, not deep cleaning; "general mouthwash" was a mis-transcription). If another SRP ever comes up: raise pain control with
   the dentist in advance and mention entecavir; pre-op ibuprofen only after asking the doctor.
 
 **How to apply:** at the next /review, an HRV dip or RHR rise around 12-10→12-13 is likely this procedure (inference
